@@ -1,2 +1,11 @@
-# Year_web_project
-The school web project for the 10th grade
+The description of pages:
+
+  Main.aspx — Входная точка, описание возможностей, #id ссылки.
+  SignUp.aspx — Регистрация (обязательно по заданию).
+  Profile.aspx — Личный кабинет (статистика из базы данных: сколько эссе написано, средний балл).
+  Dialogue.aspx — Та самая страница с диалогом («Вопрос — мнения историков»).
+  EssayTutor.aspx — Тренажер эссе с интеграцией API.
+  Biographies.aspx — База данных историков.
+  Schedule.aspx — Таймлайн подготовки/олимпиад с rowspan (обязательно по заданию).
+  Schools.aspx — Разбор исторических школ (марксисты, государственники и т.д.).
+  Sources.aspx — Каталог первоисточников.
