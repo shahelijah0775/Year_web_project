@@ -1,11 +1,11 @@
 The description of pages:
 
-  Main.aspx — Входная точка, описание возможностей, #id ссылки.
-  SignUp.aspx — Регистрация (обязательно по заданию).
-  Profile.aspx — Личный кабинет (статистика из базы данных: сколько эссе написано, средний балл).
-  Dialogue.aspx — Та самая страница с диалогом («Вопрос — мнения историков»).
-  EssayTutor.aspx — Тренажер эссе с интеграцией API.
-  Biographies.aspx — База данных историков.
-  Schedule.aspx — Таймлайн подготовки/олимпиад с rowspan (обязательно по заданию).
-  Schools.aspx — Разбор исторических школ (марксисты, государственники и т.д.).
-  Sources.aspx — Каталог первоисточников.
+  Main.aspx — Enter point, capabilitys' description and links to other pages
+  SignUp.aspx
+  Profile.aspx — Personal account (statistics from basic data: number of essays written, average score).
+  Dialogue.aspx — The dialogue page ("Question — my historians").
+  EssayTutor.aspx — Essay trainer with API integration.
+  Biographies.aspx — Historians' database.
+  Schedule.aspx — Timeline preparation/Olympiad with rowspan.
+  Schools.aspx — Analysis of historical schools (maxists, state teachers, etc.).
+  Sources.aspx — Catalog of primary sources.
