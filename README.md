@@ -1,6 +1,6 @@
 The description of pages:
 
-  1. Main.aspx — Enter point, capabilitys' description and links to other pages
+  1. Main.aspx — Enter point, capabilitys' description and links to other pages [Done]
   2. SignUp.aspx [Done]
   3. Profile.aspx — Personal account (statistics from basic data: number of essays written, average score).
   4. Dialogue.aspx — The dialogue page ("Question — my historians").
