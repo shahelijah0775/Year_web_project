@@ -15,6 +15,7 @@
 
     <webopt:bundlereference runat="server" path="~/Content/css" />
     <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+<<<<<<< HEAD
        <style>
 :root {
   --crimson: #8B1A1A;
@@ -117,6 +118,9 @@ p { text-indent: 1.5em; margin-bottom: 10px; }
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
 }
            </style>
+=======
+
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
 </head>
 <body>
     <form runat="server">

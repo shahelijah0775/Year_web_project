@@ -3,6 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\",
   "Documents": [
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project\\eywp\\eywp\\main.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\main.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
@@ -11,10 +12,13 @@
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\sources.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
+=======
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project\\eywp\\eywp\\biographies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\biographies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\eywp\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,12 +27,29 @@
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
+=======
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\eywp\\signup.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+<<<<<<< HEAD
+=======
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project\\eywp\\eywp\\biographies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\biographies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project\\eywp\\eywp\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
     }
   ],
   "DocumentGroupContainers": [
@@ -38,6 +59,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
+<<<<<<< HEAD
           "SelectedChildIndex": 0,
           "Children": [
             {
@@ -69,6 +91,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+=======
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Biographies.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Biographies.aspx.cs",
+              "RelativeDocumentMoniker": "EYWP\\Biographies.aspx.cs",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Biographies.aspx.cs",
+              "RelativeToolTip": "EYWP\\Biographies.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:36:30.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
               "Title": "Biographies.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Biographies.aspx",
               "RelativeDocumentMoniker": "EYWP\\Biographies.aspx",
@@ -81,7 +123,11 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 5,
+=======
+              "DocumentIndex": 1,
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Web.config",
               "RelativeDocumentMoniker": "EYWP\\Web.config",
@@ -94,7 +140,11 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 6,
+=======
+              "DocumentIndex": 2,
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
               "Title": "SignUp.aspx.designer.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\SignUp.aspx.designer.cs",
               "RelativeDocumentMoniker": "EYWP\\SignUp.aspx.designer.cs",
@@ -107,7 +157,11 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 3,
+=======
+              "DocumentIndex": 4,
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
               "Title": "SignUp.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\SignUp.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\SignUp.aspx.cs",
@@ -120,7 +174,11 @@
             },
             {
               "$type": "Document",
+<<<<<<< HEAD
               "DocumentIndex": 4,
+=======
+              "DocumentIndex": 5,
+>>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
               "Title": "SignUp.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\SignUp.aspx",
               "RelativeDocumentMoniker": "EYWP\\SignUp.aspx",
