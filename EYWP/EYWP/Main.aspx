@@ -170,6 +170,12 @@
             font-family: sans-serif;
             box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
         }
+
+        .signup-box {
+            margin-top: 10px;
+            font-size: 1rem;
+            color: var(--text);
+        }
     </style>
 </head>
 <body>
@@ -189,13 +195,14 @@
         </div>
 
         <div class="capabilities" id="capabilities"></div>
+        <div class="signup" id="signup"></div>
 
     </div>
 
     <script>
         const intro = document.getElementById("typewriter-intro");
         const capContainer = document.getElementById("capabilities");
-
+        const signupContainer = document.getElementById("signup");
         const introText =
             "Here you can improve your historical essay writing skills — " +
             "from mastering the basics to preparing for olympiads.\n\n" +
@@ -241,7 +248,7 @@
                 text: "Plan your preparation with a structured timeline for olympiads and exams."
             }
         ];
-
+        const signup = "But before it all you need to";
         let index = 0;
         const speed = 15;
 
@@ -261,7 +268,10 @@
         }
 
         function typeCap(capIndex) {
-            if (capIndex >= capabilities.length) return;
+            if (capIndex >= capabilities.length) {
+                showSignup();
+                return;
+            }
 
             const cap = capabilities[capIndex];
 
@@ -285,6 +295,22 @@
                     setTimeout(() => typeCap(capIndex + 1), 200);
                 });
             }, 100);
+        }
+
+        function showSignup() {
+            const box = document.createElement("div");
+            box.className = "signup-box";
+            signupContainer.appendChild(box);
+
+            typeText(box, signup + " ", () => {
+                const a = document.createElement("a");
+                a.href = "SignUp.aspx";
+                a.textContent = "sign up";
+                a.style.color = "var(--crimson)";
+                a.style.fontWeight = "700";
+                a.style.marginLeft = "6px";
+                box.appendChild(a);
+            });
         }
 
         typeText(intro, introText, () => {

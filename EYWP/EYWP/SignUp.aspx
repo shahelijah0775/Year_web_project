@@ -1,119 +1,14 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="SignUp.aspx.cs" Inherits="EYWP.SignUp" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="SignUp.aspx.cs" Inherits="EYWP.SignUp" %>
 <!DOCTYPE html>
 <html>
 <head>
     <title>Sign Up</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-<<<<<<< HEAD
-      <style>
-:root {
-  --crimson: #8B1A1A;
-  --bg: #F5F0E8;
-  --text: #2C2416;
-  --light: #E8E0CC;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'EB Garamond', Georgia, serif;
-  font-size: 18px;
-  line-height: 1.75;
-  padding: 60px 40px;
-}
-
-.page { max-width: 860px; margin: 0 auto; }
-
-.page-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.4rem;
-  color: var(--text);
-  margin-bottom: 32px;
-  display: flex;
-  align-items: baseline;
-}
-
-.page-title .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 5.5rem;
-  color: var(--crimson);
-  line-height: 0.8;
-  margin-right: 4px;
-  flex-shrink: 0;
-}
-
-.section { margin-bottom: 28px; }
-
-.section-heading {
-  display: flex;
-  align-items: baseline;
-  margin-bottom: 10px;
-}
-
-.section-heading .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 3.2rem;
-  color: var(--crimson);
-  line-height: 0.85;
-  margin-right: 2px;
-  flex-shrink: 0;
-}
-
-.section-heading .heading-text {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.25rem;
-  color: var(--text);
-  font-weight: 700;
-}
-
-.subsection-heading {
-  display: flex;
-  align-items: baseline;
-  margin-bottom: 6px;
-  margin-top: 16px;
-}
-
-.subsection-heading .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.2rem;
-  color: var(--crimson);
-  line-height: 0.85;
-  margin-right: 2px;
-  flex-shrink: 0;
-}
-
-.subsection-heading .heading-text {
-  font-family: 'EB Garamond', serif;
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-p { text-indent: 1.5em; margin-bottom: 10px; }
-.intro p { text-indent: 0; }
-
-.divider {
-  border: none;
-  border-top: 1px solid var(--light);
-  margin: 36px 0;
-}
-.stable
-{
-  border-collapse: collapse;
-  width: 100%;
-  font-family: sans-serif;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
-}
-
-  </style>
-=======
     <style>
         body {
             padding: 20px;
             font-family: Arial, sans-serif;
-            background-color = #f9f9f4;
+            background-color: #f9f9f4;
             box-shadow: inset 0 0 100px rgba(138, 77, 15, 0.2);
         }
         .form-group {
@@ -123,19 +18,19 @@ p { text-indent: 1.5em; margin-bottom: 10px; }
             display: block;
             margin-bottom: 5px;
         }
-        p::first-letter, h1::first-letter, input::first-letter {
-          float: left;
-          font-size: 3em;
-          line-height: 1;
-          padding-right: 8px;
-          color: #b22222; 
-          font-family: 'Veles', serif;
+        p::first-letter, h1::first-letter {
+            font-size: 3em;
+            line-height: 1;
+            padding-right: 8px;
+            color: #b22222;
+            font-family: 'Veles', serif;
         }
-
         input[type="text"],
         input[type="password"],
         input[type="date"],
-        input[type="email"] {
+        input[type="email"],
+        input[type="number"],
+        select {
             width: 300px;
             padding: 8px;
             border: 1px solid #ccc;
@@ -153,8 +48,24 @@ p { text-indent: 1.5em; margin-bottom: 10px; }
         input[type="submit"]:hover {
             background-color: #0056b3;
         }
+        .phone-row {
+            display: flex;
+            gap: 8px;
+        }
+        .phone-row select {
+            width: 100px;
+        }
+        .phone-row input {
+            width: 195px;
+        }
+        .hobbies-group label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: normal;
+            margin-right: 12px;
+        }
     </style>
->>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
 </head>
 <body>
     <form id="form1" runat="server">
@@ -162,29 +73,73 @@ p { text-indent: 1.5em; margin-bottom: 10px; }
             <h1>Welcome to our platform, where you can prepare for writing issues</h1>
             <p>But you need to sign up to use it</p>
             <p>Just answer to some our questions</p>
-            
+
             <div class="form-group">
                 <label for="username">Enter your username:</label>
-                <input type="text" id="username" name="username" placeholder="Enter your username" />
+                <input type="text" id="username" name="username" maxlength="30" placeholder="Enter your username" />
             </div>
-            
+
+            <div class="form-group">
+                <label for="fName">First name:</label>
+                <input type="text" id="fName" name="fName" maxlength="15" placeholder="Enter your first name" />
+            </div>
+
+            <div class="form-group">
+                <label for="lName">Last name:</label>
+                <input type="text" id="lName" name="lName" maxlength="20" placeholder="Enter your last name" />
+            </div>
+
             <div class="form-group">
                 <label for="password">Create your password:</label>
-                <input type="password" id="password" name="password" placeholder="Enter your password" />
+                <input type="password" id="password" name="password" maxlength="15" placeholder="Enter your password" />
             </div>
-            
-            <div class="form-group">
-                <label for="birthday">Share us your birthday:</label>
-                <input type="date" id="birthday" name="birthday" />
-            </div>
-            
+
             <div class="form-group">
                 <label for="email">We need also your email:</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" />
+                <input type="email" id="email" name="email" maxlength="50" placeholder="Enter your email" />
             </div>
-            
-            <input type="submit" value="Отправить" />
-        </div> 
+
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender">
+                    <option value="">-- Select --</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" maxlength="30" placeholder="Enter your city" />
+            </div>
+
+            <div class="form-group">
+                <label for="yearBorn">Year of birth:</label>
+                <input type="number" id="yearBorn" name="yearBorn" min="1900" max="2099" placeholder="e.g. 1995" style="width:300px;" />
+            </div>
+
+            <div class="form-group">
+                <label>Phone number:</label>
+                <div class="phone-row">
+                    <select id="prefix" name="prefix">
+                        <option value="">Prefix</option>
+                        <option value="050">050</option>
+                        <option value="052">052</option>
+                        <option value="053">053</option>
+                        <option value="054">054</option>
+                        <option value="055">055</option>
+                        <option value="058">058</option>
+                    </select>
+                    <input type="text" id="phone" name="phone" maxlength="7" placeholder="7-digit number" />
+                </div>
+            </div>
+
+
+            <input type="submit" value="Submit" />
+
+            <asp:Literal ID="litResult" runat="server" />
+        </div>
     </form>
 </body>
 </html>
