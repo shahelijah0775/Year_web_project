@@ -7,5 +7,5 @@ The description of pages:
   5. EssayTutor.aspx — Essay trainer with API integration.
   6. Biographies.aspx — Historians' database. [Done]
   7. Schedule.aspx — Timeline preparation/Olympiad with rowspan.
-  8. Schools.aspx — Analysis of historical schools (maxists, state teachers, etc.).
-  9. Sources.aspx — Catalog of primary sources.
+  8. Schools.aspx — Analysis of historical schools (maxists, state teachers, etc.). [Done]
+  9. Sources.aspx — Catalog of primary sources. [Done]
