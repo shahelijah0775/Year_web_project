@@ -9,3 +9,4 @@ The description of pages:
   7. Schedule.aspx — Timeline preparation/Olympiad with rowspan.
   8. Schools.aspx — Analysis of historical schools (maxists, state teachers, etc.). [Done]
   9. Sources.aspx — Catalog of primary sources. [Done]
+  10. Login.aspx - simply login page []
