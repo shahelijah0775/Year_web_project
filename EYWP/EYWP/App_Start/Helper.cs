@@ -1,55 +1,36 @@
-﻿using System;
-using System.Data;
+﻿using Microsoft.Win32;
 using System.Data.SqlClient;
-using System.Configuration;
 using System.Web;
 
 namespace EYWP
 {
-    public class Helper
+    public static class Helper
     {
+        private static bool IsSql15()
+        {
+            var key = Microsoft.Win32.Registry.LocalMachine.OpenSubKey(
+                @"SOFTWARE\Microsoft\Microsoft SQL Server\MSSQL15E.LOCALDB\MSSQLServer\CurrentVersion", false);
+            return (key != null);
+        }
         public static SqlConnection ConnectToDb()
         {
-            string connString = ConfigurationManager
-                .ConnectionStrings["EYWPConnection"].ConnectionString;
+            string path = IsSql15()
+                ? HttpContext.Current.Server.MapPath("App_Data/usersDB.mdf")
+                : HttpContext.Current.Server.MapPath("App_Data/usersDBold.mdf");
+
+            string connString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename="
+                                + path + ";Integrated Security=True;Connect Timeout=30";
             return new SqlConnection(connString);
         }
-
-        public static void DoQuery(string sql)
+        public static SqlConnection ConnectToProfileDb()
         {
-            using (SqlConnection conn = ConnectToDb())
-            using (SqlCommand cmd = new SqlCommand(sql, conn))
-            {
-                conn.Open();
-                cmd.ExecuteNonQuery();
-            }
-        }
+            string path = IsSql15()
+                ? HttpContext.Current.Server.MapPath("App_Data/userProfile.mdf")
+                : HttpContext.Current.Server.MapPath("App_Data/userProfileDBold.mdf");
 
-        public static bool IsExist(string sql)
-        {
-            using (SqlConnection conn = ConnectToDb())
-            using (SqlCommand cmd = new SqlCommand(sql, conn))
-            {
-                conn.Open();
-                using (SqlDataReader reader = cmd.ExecuteReader())
-                {
-                    return reader.Read();
-                }
-            }
-        }
-
-        public static DataTable ExecuteDataTable(string sql)
-        {
-            using (SqlConnection conn = ConnectToDb())
-            {
-                conn.Open();
-                DataTable dt = new DataTable();
-                using (SqlDataAdapter adapter = new SqlDataAdapter(sql, conn))
-                {
-                    adapter.Fill(dt);
-                }
-                return dt;
-            }
+            string connString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename="
+                                + path + ";Integrated Security=True;Connect Timeout=30";
+            return new SqlConnection(connString);
         }
     }
 }

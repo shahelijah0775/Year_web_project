@@ -1,11 +1,11 @@
-using Microsoft.Win32;
+using BCrypt.Net;
 using System;
+using System.Configuration;
 using System.Data.SqlClient;
-using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Web;
+using System.Web.Security;
 using System.Web.UI;
-using System.Web.UI.WebControls;
 
 namespace EYWP
 {
@@ -15,35 +15,6 @@ namespace EYWP
         {
             if (IsPostBack)
                 ProcessRegistration();
-        }
-
-        private static SqlConnection ConnectToDbUsers()
-        {
-            string path = IsSql15()
-                ? HttpContext.Current.Server.MapPath("App_Data/usersDB.mdf")
-                : HttpContext.Current.Server.MapPath("App_Data/usersDBold.mdf");
-
-            string connString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename="
-                                + path
-                                + ";Integrated Security=True;Connect Timeout=30";
-            return new SqlConnection(connString);
-        }
-        private static SqlConnection ConnectToDbUserProfile()
-        {
-            string path = IsSql15()
-                ? HttpContext.Current.Server.MapPath("App_Data/userProfile.mdf")
-                : HttpContext.Current.Server.MapPath("App_Data/userProfileDBold.mdf");
-
-            string connString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename="
-                                + path
-                                + ";Integrated Security=True;Connect Timeout=30";
-            return new SqlConnection(connString);
-        }
-        private static bool IsSql15()
-        {
-            RegistryKey key = Registry.LocalMachine.OpenSubKey(
-                @"SOFTWARE\Microsoft\Microsoft SQL Server\MSSQL15E.LOCALDB\MSSQLServer\CurrentVersion", false);
-            return (key != null);
         }
 
         private void ProcessRegistration()
@@ -62,8 +33,7 @@ namespace EYWP
             if (!int.TryParse(Request.Form["yearBorn"], out yearBorn))
                 yearBorn = 0;
 
-            var user = new User(uName, fName, lName, email, password,
-                                  gender, city, yearBorn, prefix, phone);
+            var user = new User(uName, fName, lName, email, password, gender, city, yearBorn, prefix, phone);
             var errors = new StringBuilder();
 
             if (string.IsNullOrWhiteSpace(uName)) errors.AppendLine("Username is required.");
@@ -88,14 +58,19 @@ namespace EYWP
                 return;
             }
 
+            string hashedPassword = BCrypt.Net.BCrypt.HashPassword(password);
+
             try
             {
-                using(SqlConnection conn = Helper.ConnectToDb())
+                string userDbConn = ConfigurationManager.ConnectionStrings["UserDbConnection"].ConnectionString;
+                string userProfileConn = ConfigurationManager.ConnectionStrings["UserProfileConnection"].ConnectionString;
+
+                // INSERT в userDB
+                using (SqlConnection conn = new SqlConnection(userDbConn))
                 using (SqlCommand cmd = new SqlCommand(
                     "INSERT INTO [dbo].[usersTbl] " +
                     "([uName],[fName],[lName],[email],[gender],[city],[yearBorn],[prefix],[phone],[pw]) " +
-                    "VALUES " +
-                    "(@uName,@fName,@lName,@email,@gender,@city,@yearBorn,@prefix,@phone,@pw)",
+                    "VALUES (@uName,@fName,@lName,@email,@gender,@city,@yearBorn,@prefix,@phone,@pw)",
                     conn))
                 {
                     cmd.Parameters.AddWithValue("@uName", uName);
@@ -107,13 +82,35 @@ namespace EYWP
                     cmd.Parameters.AddWithValue("@yearBorn", yearBorn);
                     cmd.Parameters.AddWithValue("@prefix", prefix);
                     cmd.Parameters.AddWithValue("@phone", phone);
-                    cmd.Parameters.AddWithValue("@pw", password);
-
+                    cmd.Parameters.AddWithValue("@pw", hashedPassword);
                     conn.Open();
                     cmd.ExecuteNonQuery();
                 }
 
-                ShowResult(true, "Registration successful! Welcome, " + uName + ".");
+                // INSERT в userProfile
+                using (SqlConnection conn = new SqlConnection(userProfileConn))
+                using (SqlCommand cmd = new SqlCommand(
+                    "INSERT INTO [dbo].[userProfileTbl] " +
+                    "([uName],[fName],[lName],[email],[gender],[city],[yearBorn],[prefix],[phone],[pw],[writtenEssays],[averageScore],[lastScore]) " +
+                    "VALUES (@uName,@fName,@lName,@email,@gender,@city,@yearBorn,@prefix,@phone,@pw,0,0,0)",
+                    conn))
+                {
+                    cmd.Parameters.AddWithValue("@uName", uName);
+                    cmd.Parameters.AddWithValue("@fName", fName);
+                    cmd.Parameters.AddWithValue("@lName", lName);
+                    cmd.Parameters.AddWithValue("@email", email);
+                    cmd.Parameters.AddWithValue("@gender", gender);
+                    cmd.Parameters.AddWithValue("@city", city);
+                    cmd.Parameters.AddWithValue("@yearBorn", yearBorn);
+                    cmd.Parameters.AddWithValue("@prefix", prefix);
+                    cmd.Parameters.AddWithValue("@phone", phone);
+                    cmd.Parameters.AddWithValue("@pw", hashedPassword);
+                    conn.Open();
+                    cmd.ExecuteNonQuery();
+                }
+
+                FormsAuthentication.SetAuthCookie(uName, false);
+                Response.Redirect("Profile.aspx");
             }
             catch (SqlException ex)
             {
@@ -187,15 +184,8 @@ namespace EYWP
         {
             if (string.IsNullOrWhiteSpace(email)) return "Email cannot be empty.";
             if (email.Length > 50) return "Email must be no more than 50 characters.";
-            try
-            {
-                var addr = new System.Net.Mail.MailAddress(email);
-                return "Email is valid.";
-            }
-            catch
-            {
-                return "Email is not valid.";
-            }
+            try { var addr = new System.Net.Mail.MailAddress(email); return "Email is valid."; }
+            catch { return "Email is not valid."; }
         }
 
         public string YearBornChecker(int yearBorn)

@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Main.aspx.cs" Inherits="EYWP.Main" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Main.aspx.cs" Inherits="EYWP.Main" %>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -176,6 +176,12 @@
             font-size: 1rem;
             color: var(--text);
         }
+
+        .login-box {
+            margin-top: 10px;
+            font-size: 1rem;
+            color: var(--text);
+        }
     </style>
 </head>
 <body>
@@ -196,7 +202,7 @@
 
         <div class="capabilities" id="capabilities"></div>
         <div class="signup" id="signup"></div>
-
+        <div class="login" id="login"></div>
     </div>
 
     <script>
@@ -204,7 +210,7 @@
         const capContainer = document.getElementById("capabilities");
         const signupContainer = document.getElementById("signup");
         const introText =
-            "Here you can improve your historical essay writing skills — " +
+            "Here you can improve your historical essay writing skills: " +
             "from mastering the basics to preparing for olympiads.\n\n" +
             "The site is built around a simple idea: writing a good historical essay " +
             "is a craft, and like any craft, it can be learned.";
@@ -220,7 +226,7 @@
             {
                 link: "Dialogue.aspx",
                 label: "Dialogue",
-                text: "Ask a question — get an answer in the voice of a real historical school of thought."
+                text: "Ask a question: get an answer in the voice of a real historical school of thought."
             },
             {
                 link: "Biographies.aspx",
@@ -230,7 +236,7 @@
             {
                 link: "Schools.aspx",
                 label: "Schools",
-                text: "An overview of major historiographical traditions — Marxist, statist, Annales, and others."
+                text: "An overview of major classical Russian historiographical traditions: state, monarchist and new Moscow"
             },
             {
                 link: "Sources.aspx",
@@ -249,7 +255,7 @@
             }
         ];
         const signup = "But before it all you need to";
-        let index = 0;
+        const login = "If you already have an account, you can";
         const speed = 15;
 
         function typeText(element, text, callback) {
@@ -291,7 +297,7 @@
 
             setTimeout(() => {
                 item.classList.add("visible");
-                typeText(textSpan, "— " + cap.text, () => {
+                typeText(textSpan, "\u2014 " + cap.text, () => {
                     setTimeout(() => typeCap(capIndex + 1), 200);
                 });
             }, 100);
@@ -310,6 +316,24 @@
                 a.style.fontWeight = "700";
                 a.style.marginLeft = "6px";
                 box.appendChild(a);
+                setTimeout(() => showLogin(), 400);
+            });
+        }
+
+        function showLogin() {
+            const loginContainer = document.getElementById("login");
+            const box = document.createElement("div");
+            box.className = "login-box";
+            loginContainer.appendChild(box);
+
+            typeText(box, login + " ", () => {
+                const a = document.createElement("a");
+                a.href = "Login.aspx";
+                a.textContent = "log in";
+                a.style.color = "var(--crimson)";
+                a.style.fontWeight = "700";
+                a.style.marginLeft = "6px";
+                box.appendChild(a);
             });
         }
 
@@ -322,4 +346,3 @@
     </script>
 </body>
 </html>
-
