@@ -94,15 +94,14 @@ namespace EYWP
             UserProfile profile = GetUserFromDB();
             if (profile == null) return;
 
-            uname.InnerText = profile.username;
-            fname.InnerText = profile.fname;
-            lname.InnerText = profile.lname;
+            uName.InnerText = profile.username;
+            fName.InnerText = profile.fname;
+            lName.InnerText = profile.lname;
             email.InnerText = profile.email ?? "";
             gender.InnerText = profile.gender;
             city.InnerText = profile.city;
             yearBorn.InnerText = profile.yearBorn.ToString();
-            number.InnerText = profile.number;
-            writtenEssays.InnerText = profile.writtenEssays.ToString();
+            number.InnerText = profile.number;            writtenEssays.InnerText = profile.writtenEssays.ToString();
             averageScore.InnerText = profile.averageScore.ToString();
             lastScore.InnerText = profile.lastScore.ToString();
         }

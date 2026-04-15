@@ -65,7 +65,6 @@ namespace EYWP
                 string userDbConn = ConfigurationManager.ConnectionStrings["UserDbConnection"].ConnectionString;
                 string userProfileConn = ConfigurationManager.ConnectionStrings["UserProfileConnection"].ConnectionString;
 
-                // INSERT в userDB
                 using (SqlConnection conn = new SqlConnection(userDbConn))
                 using (SqlCommand cmd = new SqlCommand(
                     "INSERT INTO [dbo].[usersTbl] " +
@@ -87,7 +86,6 @@ namespace EYWP
                     cmd.ExecuteNonQuery();
                 }
 
-                // INSERT в userProfile
                 using (SqlConnection conn = new SqlConnection(userProfileConn))
                 using (SqlCommand cmd = new SqlCommand(
                     "INSERT INTO [dbo].[userProfileTbl] " +

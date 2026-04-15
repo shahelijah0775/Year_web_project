@@ -84,7 +84,7 @@
         <div>
             <div class="head">
                  <h1>Your profile</h1>
-                 <h1 id="uname" runat="server"></h1>
+                 <h1 id="uName" runat="server"></h1>
             </div>
             <table>
                  <thead>
@@ -92,11 +92,11 @@
                  </thead>
                  <tr>
                      <th>First name</th>
-                     <td id="fname" runat="server"></td>
+                     <td id="fName" runat="server"></td>
                  </tr>
                  <tr>
                      <th>Last name</th>
-                     <td id="lname" runat="server"></td>
+                     <td id="lName" runat="server"></td>
                  </tr>
                  <tr>
                      <th>Email</th>
