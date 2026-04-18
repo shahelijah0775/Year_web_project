@@ -1,5 +1,3 @@
-C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.csproj.AssemblyReference.cache
-C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.csproj.CoreCompileInputs.cache
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\EYWP.dll.config
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\EYWP.dll
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\EYWP.pdb
@@ -61,6 +59,8 @@ C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\Antlr3.Runtime.pdb
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\Microsoft.AspNet.FriendlyUrls.xml
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\ru\System.Web.Optimization.resources.dll
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\bin\ru\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.csproj.AssemblyReference.cache
+C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.csproj.CoreCompileInputs.cache
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.csproj.Up2Date
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.dll
 C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\obj\Debug\EYWP.pdb
