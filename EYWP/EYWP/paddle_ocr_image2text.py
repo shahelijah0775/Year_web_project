@@ -25,5 +25,14 @@ with open(output_text_file, 'w', encoding='utf-8') as f:
 
 print(f"Recognition completed. Results saved to {output_text_file}.")
 result = ocr.ocr(img_path)
+
+words = []
+for line in result:
+    line = line.strip()
+    if len(line) < 3:
+        continue
+    words.append(line)
+
+text = ' '.join(words)
 print(type(result))
 print(result)
