@@ -4,7 +4,6 @@ os.environ['PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK'] = 'True'
 from paddleocr import PaddleOCR
 
 ocr = PaddleOCR(use_angle_cls=True, lang='ru')
-
 image_folder = 'C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\App_Data'
 output_text_file = 'recognized_text.txt'
 

@@ -52,6 +52,7 @@
 </head>
 <body>
     <form id="form1" runat="server">
+        <asp:Label ID="lblResult" runat="server" />
     </form>
 </body>
 </html>

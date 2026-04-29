@@ -1,0 +1,45 @@
+{
+  "structural_analysis": {
+    "topic_compliance": {
+      "score": 0,
+      "explanation": "Эссе не соответствует никакой конкретной теме, текст представляет собой набор бессвязных фраз и слов"
+    },
+    "problem": {
+      "found": false,
+      "analytical_quality": "низкая",
+      "explanation": "В эссе не сформулирована никакая конкретная проблема или вопрос"
+    },
+    "thesis": {
+      "found": false,
+      "quality": "низкая",
+      "explanation": "В эссе нет четкого тезиса или основной мысли"
+    },
+    "composition": {
+      "score": 0,
+      "explanation": "Эссе не имеет логической структуры, текст представляет собой набор бессвязных фраз и слов"
+    },
+    "conclusion": {
+      "found": false,
+      "related_to_thesis": false,
+      "explanation": "В эссе нет заключения или итогов, которые бы суммировали основные мысли"
+    }
+  },
+  "argumentation": {
+    "score": 2,
+    "arguments": [
+      {
+        "argument": "Эссе не содержит четкой и связной аргументации",
+        "has_cause_effect": false,
+        "supports_thesis": false,
+        "quality": "низкая"
+      },
+      {
+        "argument": "Текст эссе представляет собой набор бессвязных предложений и слов",
+        "has_cause_effect": false,
+        "supports_thesis": false,
+        "quality": "низкая"
+      }
+    ],
+    "explanation": "Эссе не содержит четкой и связной аргументации, текст представляет собой набор бессвязных предложений и слов, что делает его трудным для понимания и оценки."
+  }
+}

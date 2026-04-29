@@ -31,7 +31,7 @@ explanation
         }
     ],
     temperature=0.2,
-    max_completion_tokens=1024,
+    max_completion_tokens=8192,
     stream=False
 )
 
@@ -63,7 +63,7 @@ summary
         }
     ],
     temperature=0.2,
-    max_completion_tokens=4096,
+    max_completion_tokens=8192,
     stream=False
 )
 

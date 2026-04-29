@@ -69,3 +69,10 @@ raw2 = response2.choices[0].message.content
 clean2 = raw2.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
 result2 = json.loads(clean2)
 print(json.dumps(result2, ensure_ascii=False, indent=2))
+final_result = {
+    "structural_analysis": result,
+    "argumentation": result2
+}
+
+with open('analysis_result.json', 'w', encoding='utf-8') as f:
+    json.dump(final_result, f, ensure_ascii=False, indent=2)
