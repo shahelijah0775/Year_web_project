@@ -14,19 +14,19 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Проанализируй эссе по критериям и выдай JSON:
+            "content": f"""Analyze the essay based on criteria and return a JSON:
 
-topic_compliance: соответствие теме, score 0-5, explanation
-problem: сформулирована ли проблема, found true/false, analytical_quality низкая/средняя/высокая, explanation
-thesis: есть ли тезис, found true/false, quality низкая/средняя/высокая, explanation
-composition: структура и связность, score 0-5, explanation
-conclusion: есть ли итог и связан ли с тезисом, found true/false, related_to_thesis true/false, explanation
+topic_compliance: correspondence to the topic, score 0-5, explanation
+problem: is the problem formulated, found true/false, analytical_quality low/medium/high, explanation
+thesis: is there a thesis, found true/false, quality low/medium/high, explanation
+composition: structure and coherence, score 0-5, explanation
+conclusion: is there a conclusion and is it related to the thesis, found true/false, related_to_thesis true/false, explanation
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],
@@ -46,17 +46,17 @@ response2 = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Проанализируй аргументацию в эссе и выдай JSON:
+            "content": f"""Analyze the argumentation in the essay and return a JSON:
 
-score: общая оценка 0-20
-arguments: список объектов с полями argument (текст аргумента), has_cause_effect (true/false), supports_thesis (true/false), quality низкая/средняя/высокая
-explanation: общий вывод об аргументации
+score: overall score 0-20
+arguments: list of objects with fields argument (text of the argument), has_cause_effect (true/false), supports_thesis (true/false), quality low/medium/high
+explanation: general conclusion about the argumentation
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],

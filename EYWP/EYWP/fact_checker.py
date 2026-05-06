@@ -14,13 +14,13 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Извлеки из эссе все даты, события и личности. Проверь корректность и релевантность каждого. Выдай JSON с полями: facts (список объектов с type, value, correct, explanation), score 0-10, summary.
+            "content": f"""Extract all dates, events, and personalities from the essay. Check the correctness and relevance of each. Return a JSON with fields: facts (list of objects with type, value, correct, explanation), score 0-10, summary.
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],
@@ -39,13 +39,13 @@ response2 = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Извлеки все исторические термины из эссе. Проверь корректность использования и релевантность. Выдай JSON с полями: terms (список объектов с term, used_correctly, explanation), score 0-5, summary.
+            "content": f"""Extract all historical terms from the essay. Check the correctness of their usage and relevance. Return a JSON with fields: terms (list of objects with term, used_correctly, explanation), score 0-5, summary.
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],

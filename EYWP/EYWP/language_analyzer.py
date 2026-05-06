@@ -14,19 +14,19 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Проанализируй стиль эссе.
-Выдай JSON с полями: 
-scientific_quality (насколько научный стиль), 
-conversational_absence (есть ли разговорные выражения), 
-coherence (связность текста), 
+            "content": f"""Analyze the style of the essay.
+Return a JSON with fields: 
+scientific_quality (how scientific the style is), 
+conversational_absence (whether conversational expressions are present), 
+coherence (coherence of the text), 
 score 0-5, 
 explanation
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],
@@ -46,19 +46,19 @@ response2 = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "Ты эксперт по оценке исторических эссе. Отвечай строго в JSON, без пояснений вне JSON. Язык ответа: русский."
+            "content": "You are an expert in evaluating historical essays for Russian History olympiad. Answer strictly in JSON, without explanations outside the JSON. Response language: English."
         },
         {
             "role": "user",
-            "content": f"""Проанализируй грамматику эссе.
-Выдай JSON с полями:
-spelling_errors (список ошибок),
-punctuation_errors (список ошибок),
-syntax_errors (список ошибок),
+            "content": f"""Analyze the grammar of the essay.
+Return a JSON with fields:
+spelling_errors (list of errors),
+punctuation_errors (list of errors),
+syntax_errors (list of errors),
 score 0-5,
 summary
 
-Текст эссе:
+Text of the essay:
 {essay_text}"""
         }
     ],

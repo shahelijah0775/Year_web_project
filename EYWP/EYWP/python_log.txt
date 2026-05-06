@@ -1,1688 +1,306 @@
-[2026/04/29 09:01:29] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
+[2026/05/06 08:51:06] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_1.jpg...
-[2026/04/29 09:01:32] ppocr DEBUG: dt_boxes num : 5, elapsed : 0.7690765857696533
-[2026/04/29 09:01:33] ppocr DEBUG: cls num  : 5, elapsed : 0.12135934829711914
-[2026/04/29 09:01:33] ppocr DEBUG: rec_res num  : 5, elapsed : 0.33151960372924805
+[2026/05/06 08:51:09] ppocr DEBUG: dt_boxes num : 9, elapsed : 0.8285770416259766
+[2026/05/06 08:51:10] ppocr DEBUG: cls num  : 9, elapsed : 0.23582768440246582
+[2026/05/06 08:51:10] ppocr DEBUG: rec_res num  : 9, elapsed : 0.4826030731201172
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_2.jpg...
-[2026/04/29 09:01:33] ppocr DEBUG: dt_boxes num : 492, elapsed : 0.39019775390625
-[2026/04/29 09:01:35] ppocr DEBUG: cls num  : 492, elapsed : 1.3873496055603027
-[2026/04/29 09:01:41] ppocr DEBUG: rec_res num  : 492, elapsed : 6.280919790267944
+[2026/05/06 08:51:10] ppocr DEBUG: dt_boxes num : 251, elapsed : 0.29047060012817383
+[2026/05/06 08:51:11] ppocr DEBUG: cls num  : 251, elapsed : 0.8831729888916016
+[2026/05/06 08:51:14] ppocr DEBUG: rec_res num  : 251, elapsed : 2.9212398529052734
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_3.jpg...
-[2026/04/29 09:01:41] ppocr DEBUG: dt_boxes num : 106, elapsed : 0.20151042938232422
-[2026/04/29 09:01:42] ppocr DEBUG: cls num  : 106, elapsed : 0.38286924362182617
-[2026/04/29 09:01:43] ppocr DEBUG: rec_res num  : 106, elapsed : 1.4768924713134766
+[2026/05/06 08:51:14] ppocr DEBUG: dt_boxes num : 21, elapsed : 0.14031100273132324
+[2026/05/06 08:51:15] ppocr DEBUG: cls num  : 21, elapsed : 0.07190608978271484
+[2026/05/06 08:51:15] ppocr DEBUG: rec_res num  : 21, elapsed : 0.2973182201385498
+Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_4.jpg...
+[2026/05/06 08:51:15] ppocr DEBUG: dt_boxes num : 105, elapsed : 0.2360994815826416
+[2026/05/06 08:51:15] ppocr DEBUG: cls num  : 105, elapsed : 0.31468844413757324
+[2026/05/06 08:51:17] ppocr DEBUG: rec_res num  : 105, elapsed : 1.2329282760620117
+Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_5.jpg...
+[2026/05/06 08:51:17] ppocr DEBUG: dt_boxes num : 33, elapsed : 0.12527728080749512
+[2026/05/06 08:51:17] ppocr DEBUG: cls num  : 33, elapsed : 0.08933877944946289
+[2026/05/06 08:51:18] ppocr DEBUG: rec_res num  : 33, elapsed : 0.7686364650726318
 Recognition completed. Results saved to recognized_text.txt.
-[2026/04/29 09:01:43] ppocr DEBUG: dt_boxes num : 106, elapsed : 0.2008495330810547
-[2026/04/29 09:01:44] ppocr DEBUG: cls num  : 106, elapsed : 0.3257558345794678
-[2026/04/29 09:01:45] ppocr DEBUG: rec_res num  : 106, elapsed : 1.2723536491394043
+[2026/05/06 08:51:18] ppocr DEBUG: dt_boxes num : 33, elapsed : 0.1297142505645752
+[2026/05/06 08:51:18] ppocr DEBUG: cls num  : 33, elapsed : 0.08699822425842285
+[2026/05/06 08:51:18] ppocr DEBUG: rec_res num  : 33, elapsed : 0.5091207027435303
 <class 'list'>
-[[[[[54.0, 57.0], [96.0, 57.0], [96.0, 71.0], [54.0, 71.0]], ('In fact, ', 0.9350987672805786)], [[[93.0, 60.0], [106.0, 60.0], [106.0, 69.0], [93.0, 69.0]], ('°', 0.6622372269630432)], [[[107.0, 59.0], [120.0, 59.0], [120.0, 68.0], [107.0, 68.0]], ('ll', 0.5599037408828735)], [[[122.0, 58.0], [142.0, 58.0], [142.0, 69.0], [122.0, 69.0]], ('яух', 0.5130434632301331)], [[[143.0, 60.0], [168.0, 60.0], [168.0, 69.0], [143.0, 69.0]], ('хї', 0.6510518789291382)], [[[168.0, 60.0], [215.0, 60.0], [215.0, 70.0], [168.0, 70.0]], ('We get a', 0.7674574851989746)], [[[211.0, 57.0], [254.0, 57.0], [254.0, 71.0], [211.0, 71.0]], ('Struggle', 0.9724035263061523)], [[[255.0, 58.0], [270.0, 58.0], [270.0, 70.0], [255.0, 70.0]], ('for', 0.7084967494010925)], [[[272.0, 57.0], [329.0, 57.0], [329.0, 71.0], [272.0, 71.0]], ('Su√jectivity', 0.8988681435585022)], [[[336.0, 61.0], [396.0, 58.0], [397.0, 69.0], [336.0, 71.0]], ('Hentratigns', 0.8629794716835022)], [[[409.0, 59.0], [462.0, 56.0], [462.0, 70.0], [410.0, 72.0]], ('ЁЁу¤', 0.773646354675293)], [[[461.0, 57.0], [496.0, 57.0], [496.0, 71.0], [461.0, 71.0]], ('Ptюple', 0.7631518244743347)], [[[497.0, 59.0], [517.0, 59.0], [517.0, 70.0], [497.0, 70.0]], ('Are', 0.7204576134681702)], [[[513.0, 57.0], [555.0, 57.0], [555.0, 71.0], [513.0, 71.0]], ('ighting', 0.993575394153595)], [[[68.0, 74.0], [82.0, 74.0], [82.0, 83.0], [68.0, 83.0]], ('Ee', 0.6984343528747559)], [[[84.0, 72.0], [135.0, 70.0], [136.0, 84.0], [85.0, 86.0]], ('Ptneied', 0.8564213514328003)], [[[150.0, 73.0], [207.0, 73.0], [207.0, 84.0], [150.0, 84.0]], ('Endirviduals.', 0.872503936290741)], [[[233.0, 73.0], [269.0, 73.0], [269.0, 84.0], [233.0, 84.0]], ('Uject', 0.8233953714370728)], [[[285.0, 70.0], [347.0, 72.0], [347.0, 86.0], [285.0, 84.0]], ('Exploitation.', 0.943221390247345)], [[[351.0, 74.0], [409.0, 74.0], [409.0, 85.0], [351.0, 85.0]], ('Cю°pрую.', 0.7123157382011414)], [[[415.0, 74.0], [426.0, 74.0], [426.0, 83.0], [415.0, 83.0]], ('U', 0.5480085015296936)], [[[429.0, 70.0], [467.0, 72.0], [467.0, 84.0], [429.0, 82.0]], ('Cultura', 0.9795554280281067)], [[[471.0, 73.0], [529.0, 73.0], [529.0, 84.0], [471.0, 84.0]], ('Phenomend.', 0.6557397842407227)], [[[533.0, 72.0], [556.0, 72.0], [556.0, 83.0], [533.0, 83.0]], ('And', 0.984046459197998)], [[[56.0, 87.0], [96.0, 87.0], [96.0, 98.0], [56.0, 98.0]], ('рctually', 0.9161008596420288)], [[[99.0, 87.0], [133.0, 87.0], [133.0, 98.0], [99.0, 98.0]], ('We get', 0.8163120746612549)], [[[134.0, 87.0], [155.0, 87.0], [155.0, 98.0], [134.0, 98.0]], ('Tht', 0.8676223158836365)], [[[159.0, 87.0], [199.0, 87.0], [199.0, 98.0], [159.0, 98.0]], ('Tee dkm', 0.644903838634491)], [[[210.0, 88.0], [240.0, 88.0], [240.0, 98.0], [210.0, 98.0]], ('яot ', 0.6949654817581177)], [[[237.0, 87.0], [266.0, 87.0], [266.0, 98.0], [237.0, 98.0]], ('Houl.', 0.6985067129135132)], [[[267.0, 87.0], [293.0, 87.0], [293.0, 98.0], [267.0, 98.0]], ('t', 0.8315929174423218)], [[[297.0, 84.0], [321.0, 87.0], [319.0, 98.0], [296.0, 96.0]], ('ou', 0.5653306245803833)], [[[323.0, 87.0], [346.0, 87.0], [346.0, 98.0], [323.0, 98.0]], ('WOn', 0.6305394768714905)], [[[352.0, 87.0], [374.0, 87.0], [374.0, 99.0], [352.0, 99.0]], ('Sign', 0.7619920969009399)], [[[387.0, 88.0], [402.0, 88.0], [402.0, 96.0], [387.0, 96.0]], ('Hh?', 0.5125529170036316)], [[[428.0, 84.0], [456.0, 86.0], [455.0, 98.0], [426.0, 96.0]], ('Of the', 0.9074836373329163)], [[[457.0, 88.0], [487.0, 88.0], [487.0, 99.0], [457.0, 99.0]], ('Yame.', 0.5150498747825623)], [[[491.0, 87.0], [533.0, 87.0], [533.0, 97.0], [491.0, 97.0]], ('Freedlz', 0.8186254501342773)], [[[537.0, 87.0], [555.0, 87.0], [555.0, 98.0], [537.0, 98.0]], ('ie', 0.9898638725280762)], [[[55.0, 100.0], [87.0, 100.0], [87.0, 111.0], [55.0, 111.0]], ('In the', 0.9061810374259949)], [[[124.0, 100.0], [155.0, 100.0], [155.0, 111.0], [124.0, 111.0]], ('itself.', 0.7942761778831482)], [[[158.0, 100.0], [203.0, 100.0], [203.0, 111.0], [158.0, 111.0]], ('Whateue!', 0.7688155174255371)], [[[200.0, 100.0], [275.0, 100.0], [275.0, 111.0], [200.0, 111.0]], ('that might kt -', 0.8916903138160706)], [[[55.0, 114.0], [84.0, 114.0], [84.0, 125.0], [55.0, 125.0]], ('o be', 0.5926401019096375)], [[[80.0, 114.0], [138.0, 114.0], [138.0, 125.0], [80.0, 125.0]], ('At the table.', 0.9663618803024292)], [[[55.0, 129.0], [87.0, 129.0], [87.0, 140.0], [55.0, 140.0]], ('L get', 0.6116485595703125)], [[[86.0, 128.0], [108.0, 128.0], [108.0, 139.0], [86.0, 139.0]], ('How', 0.8148846626281738)], [[[110.0, 128.0], [134.0, 128.0], [134.0, 140.0], [110.0, 140.0]], ('They', 0.9433192014694214)], [[[162.0, 128.0], [183.0, 128.0], [183.0, 139.0], [162.0, 139.0]], ('ю', 0.5000265836715698)], [[[188.0, 128.0], [231.0, 128.0], [231.0, 139.0], [188.0, 139.0]], ('Bealutifu', 0.7502343654632568)], [[[233.0, 129.0], [272.0, 129.0], [272.0, 140.0], [233.0, 140.0]], ('o уe', 0.73335200548172)], [[[269.0, 128.0], [292.0, 128.0], [292.0, 139.0], [269.0, 139.0]], ('And', 0.5822288393974304)], [[[290.0, 127.0], [351.0, 127.0], [351.0, 141.0], [290.0, 141.0]], ('be ashamed.', 0.9637261033058167)], [[[56.0, 140.0], [91.0, 143.0], [90.0, 154.0], [55.0, 151.0]], ('To livt.', 0.8372677564620972)], [[[92.0, 143.0], [119.0, 143.0], [119.0, 152.0], [92.0, 152.0]], ('hen', 0.6687779426574707)], [[[121.0, 142.0], [139.0, 142.0], [139.0, 152.0], [121.0, 152.0]], ('The', 0.7465904355049133)], [[[143.0, 142.0], [173.0, 142.0], [173.0, 152.0], [143.0, 152.0]], ('Elack', 0.894302487373352)], [[[174.0, 142.0], [230.0, 142.0], [230.0, 152.0], [174.0, 152.0]], ("Man'e debt", 0.7503118515014648)], [[[232.0, 142.0], [266.0, 142.0], [266.0, 152.0], [232.0, 152.0]], ('Hrill be.', 0.7311378717422485)], [[[266.0, 142.0], [290.0, 142.0], [290.0, 153.0], [266.0, 153.0]], ('plid.', 0.889268696308136)], [[[55.0, 152.0], [96.0, 156.0], [95.0, 170.0], [54.0, 166.0]], ('poe', 0.8261101841926575)], [[[92.0, 156.0], [123.0, 156.0], [123.0, 167.0], [92.0, 167.0]], ('to the', 0.8540756106376648)], [[[124.0, 155.0], [160.0, 155.0], [160.0, 169.0], [124.0, 169.0]], ('Ppeiple.', 0.8565502762794495)], [[[162.0, 156.0], [179.0, 156.0], [179.0, 167.0], [162.0, 167.0]], ('яш', 0.6019853353500366)], [[[177.0, 153.0], [214.0, 156.0], [213.0, 170.0], [176.0, 167.0]], ('delay.', 0.8568832278251648)], [[[55.0, 169.0], [91.0, 169.0], [91.0, 180.0], [55.0, 180.0]], ('Ur not', 0.8207240700721741)], [[[90.0, 169.0], [115.0, 169.0], [115.0, 180.0], [90.0, 180.0]], ('Dein!', 0.7385033369064331)], [[[118.0, 170.0], [181.0, 168.0], [181.0, 179.0], [118.0, 181.0]], ('ptreeived by.', 0.8412513732910156)], [[[182.0, 169.0], [201.0, 169.0], [201.0, 180.0], [182.0, 180.0]], ('The', 0.7132310271263123)], [[[201.0, 170.0], [229.0, 167.0], [230.0, 178.0], [202.0, 180.0]], ('Color', 0.8029801249504089)], [[[246.0, 168.0], [268.0, 168.0], [268.0, 180.0], [246.0, 180.0]], ('o°у', 0.7457642555236816)], [[[272.0, 168.0], [292.0, 168.0], [292.0, 180.0], [272.0, 180.0]], ('kin', 0.9917098879814148)], [[[316.0, 169.0], [334.0, 169.0], [334.0, 180.0], [316.0, 180.0]], ('яo', 0.6821190118789673)], [[[336.0, 168.0], [360.0, 168.0], [360.0, 180.0], [336.0, 180.0]], ('Only', 0.931460440158844)], [[[362.0, 166.0], [379.0, 169.0], [377.0, 182.0], [360.0, 179.0]], ('The', 0.8061652183532715)], [[[381.0, 168.0], [405.0, 168.0], [405.0, 180.0], [381.0, 180.0]], ('Hoal', 0.6372807025909424)], [[[403.0, 167.0], [454.0, 167.0], [454.0, 181.0], [403.0, 181.0]], ('Itself that', 0.8758202195167542)], [[[453.0, 169.0], [493.0, 169.0], [493.0, 180.0], [453.0, 180.0]], ('Tmatter.', 0.7846181392669678)], [[[496.0, 168.0], [513.0, 168.0], [513.0, 180.0], [496.0, 180.0]], ('шt', 0.8314327001571655)], [[[512.0, 165.0], [554.0, 167.0], [553.0, 181.0], [511.0, 179.0]], ('also the', 0.8094611167907715)], [[[56.0, 183.0], [107.0, 183.0], [107.0, 194.0], [56.0, 194.0]], ('Fory-yeaу', 0.6575307846069336)], [[[106.0, 184.0], [145.0, 184.0], [145.0, 195.0], [106.0, 195.0]], ('юях', 0.6891751289367676)], [[[147.0, 183.0], [171.0, 183.0], [171.0, 194.0], [147.0, 194.0]], ('to it.', 0.7937195897102356)], [[[176.0, 183.0], [197.0, 183.0], [197.0, 194.0], [176.0, 194.0]], ('х', 0.725862979888916)], [[[198.0, 183.0], [223.0, 183.0], [223.0, 194.0], [198.0, 194.0]], ('рiя', 0.6545538902282715)], [[[226.0, 183.0], [252.0, 183.0], [252.0, 195.0], [226.0, 195.0]], ('thing', 0.950532078742981)], [[[279.0, 183.0], [333.0, 183.0], [333.0, 194.0], [279.0, 194.0]], ('Underataind', 0.8266795873641968)], [[[337.0, 182.0], [365.0, 182.0], [365.0, 195.0], [337.0, 195.0]], ('Which', 0.8517409563064575)], [[[368.0, 183.0], [423.0, 183.0], [423.0, 194.0], [368.0, 194.0]], ('Cuordinite', 0.7919652462005615)], [[[424.0, 184.0], [460.0, 184.0], [460.0, 195.0], [424.0, 195.0]], ('ste', 0.793609082698822)], [[[459.0, 183.0], [491.0, 181.0], [492.0, 193.0], [460.0, 195.0]], ("You'he", 0.8668591380119324)], [[[493.0, 180.0], [556.0, 182.0], [555.0, 196.0], [492.0, 194.0]], ('following to', 0.9092510342597961)], [[[55.0, 196.0], [140.0, 196.0], [140.0, 209.0], [55.0, 209.0]], ('Achieve freedoim.', 0.9642506837844849)]]]
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+[[[[[455.0, 84.0], [538.0, 84.0], [538.0, 97.0], [455.0, 97.0]], ('Рш', 0.5152559280395508)], [[[78.0, 146.0], [316.0, 146.0], [316.0, 160.0], [78.0, 160.0]], ('Httpsru. Wikipedie.orgLwikixonkoI_.', 0.6292850971221924)], [[[310.0, 144.0], [406.0, 147.0], [406.0, 161.0], [310.0, 159.0]], ('-Hapgeraht ko.', 0.6498565673828125)], [[[464.0, 144.0], [503.0, 147.0], [503.0, 159.0], [464.0, 156.0]], ('щюэх', 0.7298914194107056)], [[[59.0, 162.0], [135.0, 162.0], [135.0, 176.0], [59.0, 176.0]], ('HttElf www.', 0.7603746652603149)], [[[133.0, 162.0], [187.0, 160.0], [187.0, 174.0], [133.0, 176.0]], ('At.deml.', 0.6913776397705078)], [[[188.0, 162.0], [331.0, 162.0], [331.0, 176.0], [188.0, 176.0]], ('EuUhibeoofHltauEt.', 0.6896325945854187)], [[[326.0, 163.0], [343.0, 163.0], [343.0, 175.0], [326.0, 175.0]], ('Iя.', 0.7672900557518005)], [[[341.0, 161.0], [504.0, 162.0], [504.0, 176.0], [341.0, 175.0]], ('Naruuliar ur--b_su-lerasiB', 0.6547927260398865)], [[[523.0, 161.0], [529.0, 161.0], [529.0, 177.0], [523.0, 177.0]], ('у', 0.6370913982391357)], [[[115.0, 179.0], [249.0, 179.0], [249.0, 192.0], [115.0, 192.0]], ('ttE.mihhe.', 0.6995223760604858)], [[[248.0, 180.0], [309.0, 180.0], [309.0, 191.0], [248.0, 191.0]], ('уюу', 0.7625620365142822)], [[[308.0, 179.0], [410.0, 179.0], [410.0, 192.0], [308.0, 192.0]], ('-misnkhider-', 0.6612343192100525)], [[[431.0, 180.0], [466.0, 180.0], [466.0, 191.0], [431.0, 191.0]], ('Zz', 0.7324832677841187)], [[[464.0, 179.0], [504.0, 179.0], [504.0, 193.0], [464.0, 193.0]], ('шig', 0.6043863296508789)], [[[102.0, 195.0], [406.0, 195.0], [406.0, 208.0], [102.0, 208.0]], ('Httpbtwwu. Eavehietury. budkartadbratskala-mogila', 0.7480949759483337)], [[[401.0, 195.0], [501.0, 195.0], [501.0, 208.0], [401.0, 208.0]], ('Zhert-fashizma', 0.7960214614868164)], [[[448.0, 209.0], [504.0, 207.0], [504.0, 224.0], [449.0, 227.0]], ('Inaroulua', 0.7716230750083923)], [[[155.0, 227.0], [503.0, 227.0], [503.0, 241.0], [155.0, 241.0]], ('HttE wuw.mishphagrg pamlat uge-pamlathiky-Ierovle', 0.8101094961166382)], [[[225.0, 244.0], [300.0, 244.0], [300.0, 258.0], [225.0, 258.0]], ('Itt pstwww.', 0.6506887674331665)], [[[349.0, 245.0], [425.0, 245.0], [425.0, 257.0], [349.0, 257.0]], ('mdatchty', 0.6780633330345154)], [[[440.0, 241.0], [503.0, 244.0], [503.0, 258.0], [439.0, 256.0]], ('Z7э¤in', 0.5719799995422363)], [[[104.0, 261.0], [179.0, 261.0], [179.0, 273.0], [104.0, 273.0]], ('Ittpewruw.', 0.7332413196563721)], [[[175.0, 261.0], [237.0, 261.0], [237.0, 272.0], [175.0, 272.0]], ('Jeuishigen.', 0.840488851070404)], [[[233.0, 260.0], [503.0, 260.0], [503.0, 273.0], [233.0, 273.0]], ('ure belarusneuslettere gmel GumelGhettE.', 0.7668517827987671)], [[[444.0, 277.0], [503.0, 277.0], [503.0, 288.0], [444.0, 288.0]], ('Iridex, itm', 0.8183936476707458)]]]
+юъ
+яР
+,x,d
+шрэ
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
+я
+хш
+яя
+ш
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
 °у
-Hiupts.
-х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэ
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 {
   "topic_compliance": {
     "score": 0,
-    "explanation": "▌ёёх эх ёююЄтхЄёЄтєхЄ эшъръющ ъюэъЁхЄэющ Єхьх, ЄхъёЄ яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї ЇЁрч ш ёыют"
+    "explanation": "▌ёёх эх ёюфхЁцшЄ эшъръющ ёт чэющ шэЇюЁьрЎшш, ёююЄтхЄёЄтє■∙хщ ъюэъЁхЄэющ Єхьх."
   },
   "problem": {
     "found": false,
     "analytical_quality": "эшчър ",
-    "explanation": "┬ ¤ёёх эх ёЇюЁьєышЁютрэр эшърър  ъюэъЁхЄэр  яЁюсыхьр шыш тюяЁюё"
+    "explanation": "┬ ¤ёёх эх ёЇюЁьєышЁютрэр эшърър  яЁюсыхьр шыш тюяЁюё фы  рэрышчр."
   },
   "thesis": {
     "found": false,
     "quality": "эшчър ",
-    "explanation": "┬ ¤ёёх эхЄ ўхЄъюую Єхчшёр шыш юёэютэющ ь√ёыш"
+    "explanation": "╥хчшё шыш юёэютэр  ь√ёы№ ¤ёёх юЄёєЄёЄтєхЄ."
   },
   "composition": {
     "score": 0,
-    "explanation": "▌ёёх эх шьххЄ ыюушўхёъющ ёЄЁєъЄєЁ√, ЄхъёЄ яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї ЇЁрч ш ёыют"
+    "explanation": "▌ёёх яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї ёшьтюыют ш ёыют, эх шьх■∙шї эшъръющ ыюушўхёъющ ёЄЁєъЄєЁ√ шыш ёт чэюёЄш."
   },
   "conclusion": {
     "found": false,
     "related_to_thesis": false,
-    "explanation": "┬ ¤ёёх эхЄ чръы■ўхэш  шыш шЄюуют, ъюЄюЁ√х с√ ёєььшЁютрыш юёэютэ√х ь√ёыш"
+    "explanation": "╚Єюу шыш т√тюф ¤ёёх юЄёєЄёЄтєхЄ, яюёъюы№ъє эхЄ эшъръющ юёэютэющ ь√ёыш шыш Єхчшёр, ъ ъюЄюЁюьє ьюцэю с√ыю с√ яЁшщЄш."
   }
 }
 {
-  "score": 2,
-  "arguments": [
-    {
-      "argument": "▌ёёх эх ёюфхЁцшЄ ўхЄъющ ш ёт чэющ рЁуєьхэЄрЎшш",
-      "has_cause_effect": false,
-      "supports_thesis": false,
-      "quality": "эшчър "
-    },
-    {
-      "argument": "╥хъёЄ ¤ёёх яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї яЁхфыюцхэшщ ш ёыют",
-      "has_cause_effect": false,
-      "supports_thesis": false,
-      "quality": "эшчър "
-    }
-  ],
-  "explanation": "▌ёёх эх ёюфхЁцшЄ ўхЄъющ ш ёт чэющ рЁуєьхэЄрЎшш, ЄхъёЄ яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї яЁхфыюцхэшщ ш ёыют, ўЄю фхырхЄ хую ЄЁєфэ√ь фы  яюэшьрэш  ш юЎхэъш."
+  "score": 0,
+  "arguments": [],
+  "explanation": "▌ёёх эх ёюфхЁцшЄ эшъръшї рЁуєьхэЄют шыш ёт чэюую ЄхъёЄр, яЁхфёЄрты   ёюсющ эрсюЁ ёыєўрщэ√ї ёшьтюыют ш ЇЁруьхэЄют ёыют. ╬Ўхэър эх ьюцхЄ с√Є№ яЁшётюхэр, яюёъюы№ъє ¤ёёх эх ёююЄтхЄёЄтєхЄ ьшэшьры№э√ь ЄЁхсютрэш ь ъ ёюфхЁцрэш■ ш ёЄЁєъЄєЁх."
 }
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+юъ
+яР
+,x,d
+шрэ
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
+я
+хш
+яя
+ш
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
 °у
-Hiupts.
-х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэ
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 {
-  "facts": [
-    {
-      "type": "╦шўэюёЄ№",
-      "value": "Hughes",
-      "correct": true,
-      "explanation": "┬хЁю Єэю, шьххЄё  т тшфє ╦¤эуёЄюэ ╒№■ч, рьхЁшърэёъшщ яю¤Є ш яшёрЄхы№"
-    },
-    {
-      "type": "╦шўэюёЄ№",
-      "value": "Kipling",
-      "correct": true,
-      "explanation": "┬хЁю Єэю, шьххЄё  т тшфє ╨хф№ Ёф ╩шяышэу, сЁшЄрэёъшщ яшёрЄхы№ ш яю¤Є"
-    },
-    {
-      "type": "╤юс√Єшх",
-      "value": "╩юыюэшчрЎш ",
-      "correct": true,
-      "explanation": "▌ёёх єяюьшэрхЄ ъюыюэшчрЎш■ ш хх тыш эшх эр Ёрчышўэ√х ёЄЁрэ√ ш ъєы№ЄєЁ√"
-    },
-    {
-      "type": "─рЄр",
-      "value": "═х єърчрэр",
-      "correct": false,
-      "explanation": "┬ ¤ёёх эх єяюьшэр■Єё  ъюэъЁхЄэ√х фрЄ√"
-    },
-    {
-      "type": "╦шўэюёЄ№",
-      "value": "╩хэфЁшў",
-      "correct": true,
-      "explanation": "┬хЁю Єэю, шьххЄё  т тшфє ╩хэфЁшъ ╦рьрЁ, рьхЁшърэёъшщ Ё¤яхЁ ш ьєч√ърэЄ"
-    }
-  ],
-  "score": 2,
-  "summary": "▌ёёх ёюфхЁцшЄ ЇЁруьхэЄ√ ЄхъёЄр, ъюЄюЁ√х ЄЁєфэю яюэ Є№ ш шэЄхЁяЁхЄшЁютрЄ№. ┬ эхь єяюьшэр■Єё  Ёрчышўэ√х ышўэюёЄш, ёюс√Єш  ш ъюэЎхяЎшш, эю юэш эх ёт чрэ√ ьхцфє ёюсющ ыюушўхёъш. ╥хъёЄ ёюфхЁцшЄ ьэюую ю°шсюъ ш эх шьххЄ ўхЄъющ ёЄЁєъЄєЁ√."
+  "facts": [],
+  "score": 0,
+  "summary": "▌ёёх эх ёюфхЁцшЄ эшъръшї юёь√ёыхээ√ї шёЄюЁшўхёъшї ЇръЄют, ёюс√Єшщ шыш ышўэюёЄхщ. ╥хъёЄ яЁхфёЄрты хЄ ёюсющ эрсюЁ ёыєўрщэ√ї ёшьтюыют ш ёыют, эх шьх■∙шї эшъръюую юЄэю°хэш  ъ шёЄюЁшш."
 }
 {
-  "terms": [
-    {
-      "term": "╨┼═└╚╤╤└═╤",
-      "used_correctly": false,
-      "explanation": "═хяЁртшы№эюх шёяюы№чютрэшх ЄхЁьшэр, юЄёєЄёЄтєхЄ ъюэЄхъёЄ"
-    },
-    {
-      "term": "╒№■ч",
-      "used_correctly": false,
-      "explanation": "┬ючьюцэю, шьххЄё  т тшфє ╦¤эуёЄюэ ╒№■ч, эю шёяюы№чютрэшх ЄхЁьшэр эх ёэю"
-    },
-    {
-      "term": "╩юыюэшчрЎш ",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  ъюыюэшрышчьр"
-    },
-    {
-      "term": "╚ьяхЁш ",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  сЁшЄрэёъющ шьяхЁшш"
-    },
-    {
-      "term": "╩ряшЄрышчь",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  ¤ъюэюьшўхёъшї ёшёЄхь"
-    },
-    {
-      "term": "╨рсёЄтю",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  шёЄюЁшш ЁрсёЄтр"
-    },
-    {
-      "term": "├Ёрцфрэёъшх яЁртр",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  сюЁ№с√ чр уЁрцфрэёъшх яЁртр"
-    },
-    {
-      "term": "╚фхэЄшўэюёЄ№",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  шфхэЄшўэюёЄш ш ёрьююяЁхфхыхэш "
-    },
-    {
-      "term": "╩єы№ЄєЁр",
-      "used_correctly": true,
-      "explanation": "╥хЁьшэ шёяюы№чєхЄё  т ъюэЄхъёЄх юсёєцфхэш  ъєы№ЄєЁэ√ї Ёрчышўшщ ш тыш эшщ"
-    }
-  ],
-  "score": 2,
-  "summary": "▌ёёх ёюфхЁцшЄ Ё ф шёЄюЁшўхёъшї ЄхЁьшэют, эю шї шёяюы№чютрэшх ўрёЄю с√трхЄ эх ёэ√ь шыш эхъюЁЁхъЄэ√ь. ╬ЄёєЄёЄтєхЄ ўхЄър  ёЄЁєъЄєЁр ш ыюушър т шчыюцхэшш шфхщ. ╥хъёЄ ёюфхЁцшЄ ьэюую ю°шсюъ ш эх ёэюёЄхщ, ўЄю чрЄЁєфэ хЄ яюэшьрэшх ртЄюЁёъюую чрь√ёыр."
+  "terms": [],
+  "score": 0,
+  "summary": "▌ёёх эх ёюфхЁцшЄ шёЄюЁшўхёъшї ЄхЁьшэют шыш ёт чэюую ЄхъёЄр, яЁхфёЄрты   ёюсющ эрсюЁ ёыєўрщэ√ї ёшьтюыют ш ЇЁруьхэЄют ёыют. ═хюсїюфшью яЁхфюёЄртшЄ№ юёь√ёыхээ√щ ЄхъёЄ фы  юЎхэъш."
 }
 Saved to fact_check_result.json
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+юъ
+яР
+,x,d
+шрэ
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
+я
+хш
+яя
+ш
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
 °у
-Hiupts.
-х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэ
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 {
   "scientific_quality": 0,
   "conversational_absence": 0,
   "coherence": 0,
   "score": 0,
-  "explanation": "╥хъёЄ ¤ёёх эх шьххЄ эрєўэюую ёЄшы , ёюфхЁцшЄ ьэюую ЁрчуютюЁэ√ї т√Ёрцхэшщ ш эх шьххЄ ёт чэюёЄш. ╬э яЁхфёЄрты хЄ ёюсющ эрсюЁ схёёт чэ√ї яЁхфыюцхэшщ ш ёыют, ўЄю фхырхЄ хую эхтючьюцэю юЎхэшЄ№ ъръ эрєўэюх шыш ышЄхЁрЄєЁэюх яЁюшчтхфхэшх."
+  "explanation": "╥хъёЄ ¤ёёх эх шьххЄ ёь√ёыр ш эх ёюфхЁцшЄ эшъръющ эрєўэющ шыш ыюушўхёъющ ёЄЁєъЄєЁ√. ╬э яЁхфёЄрты хЄ ёюсющ эрсюЁ ёыєўрщэ√ї ёшьтюыют ш ёыют, эх юсЁрчє■∙шї ёт чэюую ЄхъёЄр."
 }
-{
-  "spelling_errors": [
-    "aren",
-    "H╨",
-    "Hю╨",
-    "I. 1, Tou",
-    "Iяgston",
-    "чtle",
-    "┼",
-    "Lptimistic",
-    "°у",
-    "Hiupts",
-    "х",
-    "Heclares",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod",
-    "Elack",
-    "thig",
-    "Cm°уt",
-    "Shie",
-    "хl",
-    "peirt",
-    "Butstundin",
-    "Tmefmberg",
-    "Tey",
-    "Als",
-    "Wфll",
-    "я°я",
-    "Writ",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Dthe",
-    "Eш√c",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "Tespinds",
-    "Rudyaurd",
-    "Burdlen",
-    "E°Ёptрn",
-    "Eritish",
-    "Eipire",
-    "Uppressig",
-    "рtiя",
-    "°°э",
-    "Wrile's",
-    "Culonists",
-    "ёюхуыф",
-    "ibe",
-    "Idea ls",
-    "Tretdom",
-    "Chiris",
-    "рnd",
-    "Ett",
-    "Actрlly",
-    "De strbyed",
-    "Traditiuna",
-    "ppuрtion",
-    "ifestle",
-    "Tke",
-    "Elicl",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief",
-    "Ё°у",
-    "king",
-    "To toil",
-    "Serf",
-    "nd",
-    "uuld",
-    "e",
-    "Hine",
-    "metrupoli",
-    "Ent",
-    "Colonie",
-    "SIEUNE",
-    "Dul",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "Wуgt",
-    "Bretd",
-    "Ёюху",
-    "Clon",
-    "Chiunch",
-    "rd",
-    "Cуthusх",
-    "Ge",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "Cplonies",
-    "E°",
-    "Harrigun",
-    "Hint",
-    "Cunflict",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy",
-    "°Є",
-    "ppressed",
-    "шЮх",
-    "Ereuth",
-    "D°ёу",
-    "Publir",
-    "т",
-    "pх",
-    "ll",
-    "ComЄU",
-    "igh",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "He",
-    "рppeрl",
-    "Educated",
-    "°ЁЁ",
-    "ях",
-    "Thi",
-    "ю╝Ю",
-    "Юite",
-    "Syelem",
-    "CllurE",
-    "E°",
-    "othe",
-    "Pant",
-    "Cmnit",
-    "Preferred",
-    "Tight",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood",
-    "Genlgt",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt",
-    "Elvig",
-    "eriuge",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret",
-    "Te",
-    "He",
-    "Hon",
-    "ЁЁхру",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti",
-    "Pweуs",
-    "Thit",
-    "bt",
-    "I.-Aikin",
-    "Hd",
-    "yedeir",
-    "Tedld",
-    "Jegust",
-    "Є",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns",
-    "Tell",
-    "To",
-    "ta",
-    "policy",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution",
-    "Eut",
-    "Bendl",
-    "Oe",
-    "Balckwraird",
-    "PicЮ",
-    "allsha",
-    "х",
-    "i",
-    "kin",
-    "шя",
-    "T",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "х",
-    "р",
-    "ыю",
-    "Jeus",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate",
-    "Then",
-    "peciall",
-    "it",
-    "Ti",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "Anicie",
-    "Egpt",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem",
-    "Lilie",
-    "He",
-    "vell",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife",
-    "Autho",
-    "Huliceg",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force",
-    "Thit",
-    "Within",
-    "Tnd",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit",
-    "я",
-    "pariculr",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright"
-  ],
-  "punctuation_errors": [
-    "aren",
-    "RENAISSANCE",
-    "Єю",
-    "H╨",
-    "Hю╨",
-    "I. 1, Tou",
-    "Iяgston",
-    "чtle",
-    "┼",
-    "Lptimistic",
-    "°у",
-    "Hiupts",
-    "х",
-    "Heclares",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod",
-    "The",
-    "Elack",
-    "thig",
-    "Cm°уt",
-    "Will",
-    "Ee",
-    "Shie",
-    "хl",
-    "peirt",
-    "Butstundin",
-    "Tmefmberg",
-    "Tey",
-    "Als",
-    "Wфll",
-    "я°я",
-    "Writ",
-    "Others",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Dthe",
-    "Identity",
-    "I.",
-    "Tht",
-    "Ei√c",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "T",
-    "th",
-    "Tespinds",
-    "я",
-    "Thi",
-    "Pe",
-    "Rudyaurd",
-    "Kipling",
-    "IThe",
-    "White",
-    "°",
-    "Burdlen",
-    "ppeal",
-    "T",
-    "The",
-    "E°Ёptрn",
-    "Clonia",
-    "Gystem",
-    "firstly",
-    "Eritish",
-    "Eipire",
-    "Uppressig",
-    "lot",
-    "рtiя",
-    "°°э",
-    "The",
-    "World",
-    "х",
-    "Wrile's",
-    "The",
-    "Culonists",
-    "Invasion",
-    "future",
-    "The",
-    "Thir",
-    "World",
-    "Countries",
-    "ёюхуыф",
-    "Itself",
-    "ibe",
-    "r",
-    "Idea",
-    "ls",
-    "°",
-    "Tretdom",
-    "Civiliration",
-    "The",
-    "Chiris",
-    "tial",
-    "°хуу",
-    "рnd",
-    "Ett",
-    "Actрlly",
-    "De",
-    "strbyed",
-    "The",
-    "Traditiuna",
-    "ppuрtion",
-    "ifestle",
-    "Tke",
-    "The",
-    "Elicl",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief",
-    "Ё°у",
-    "king",
-    "To",
-    "toil",
-    "Serf",
-    "nd",
-    "And",
-    "uuld",
-    "e",
-    "Hine",
-    "The",
-    "metrupoli",
-    "Ent",
-    "Colonie",
-    "SIEUNE",
-    "dignified",
-    "Dul",
-    "the",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "The",
-    "Wуgt",
-    "Bretd",
-    "°Ю",
-    "Three",
-    "Ёюху",
-    "Clon",
-    "Chiunch",
-    "rd",
-    "Cуthusх",
-    "Helped",
-    "to",
-    "Ge",
-    "generaite",
-    "Of",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "я",
-    "Cplonies",
-    "E°",
-    "Harrigun",
-    "Hint",
-    "Th",
-    "Cunflict",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e",
-    "i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy",
-    "°Є",
-    "ppressed",
-    "шЮх",
-    "Ereuth",
-    "E",
-    "Fight",
-    "tht",
-    "D°ёу",
-    "Publir",
-    "Enemy",
-    "т",
-    "The",
-    "pх",
-    "ll",
-    "The",
-    "lack",
-    "ComЄU",
-    "igh",
-    "With",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "Then",
-    "He",
-    "рppeрl",
-    "Educated",
-    "°ЁЁ",
-    "ях",
-    "Thi",
-    "ю╝Ю",
-    "Юite",
-    "Syelem",
-    "CllurE",
-    "E°",
-    "othe",
-    "Pant",
-    "Cmnit",
-    "Preferred",
-    "Tight",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood",
-    "Genlgt",
-    "And",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt",
-    "Elvig",
-    "eriuge",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret",
-    "Te",
-    "He",
-    "Hon",
-    "ЁЁхру",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily",
-    "The",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti",
-    "Pweуs",
-    "Thit",
-    "bt",
-    "I.-Aikin",
-    "Hd",
-    "yedeir",
-    "Tedld",
-    "Jegust",
-    "Є",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns",
-    "Tell",
-    "To",
-    "ta",
-    "policy",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution",
-    "Eut",
-    "Bendl",
-    "Oe",
-    "Balckwraird",
-    "PicЮ",
-    "allsha",
-    "х",
-    "i",
-    "kin",
-    "шя",
-    "T",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "х",
-    "р",
-    "ыю",
-    "Jeus",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate",
-    "Then",
-    "peciall",
-    "it",
-    "Ti",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "Anicie",
-    "Egpt",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem",
-    "Lilie",
-    "He",
-    "vell",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife",
-    "Autho",
-    "Huliceg",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force",
-    "Thit",
-    "Within",
-    "Tnd",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit",
-    "я",
-    "pariculr",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright",
-    "In",
-    "fact",
-    "°",
-    "ll",
-    "яух",
-    "хї",
-    "We",
-    "get",
-    "a",
-    "Struggle",
-    "for",
-    "Su√jectivity",
-    "Hentratigns",
-    "ЁЁу¤",
-    "Ptюple",
-    "Are",
-    "ighting",
-    "Ee",
-    "Ptneied",
-    "Endirviduals",
-    "Uject",
-    "Exploitation",
-    "Cю°pрую",
-    "U",
-    "Cultura",
-    "Phenomend",
-    "And",
-    "рctually",
-    "We",
-    "get",
-    "Tht",
-    "Tee",
-    "dkm",
-    "яot",
-    "Houl",
-    "t",
-    "ou",
-    "WOn",
-    "Sign",
-    "Hh",
-    "Of",
-    "the",
-    "Yame",
-    "Freedlz",
-    "ie",
-    "In",
-    "the",
-    "itself",
-    "Whateue",
-    "that",
-    "might",
-    "kt",
-    "o",
-    "be",
-    "At",
-    "the",
-    "table",
-    "L",
-    "get",
-    "How",
-    "They",
-    "ю",
-    "Bealutifu",
-    "o",
-    "уe",
-    "And",
-    "be",
-    "ashamed",
-    "To",
-    "livt",
-    "hen",
-    "The",
-    "Elack",
-    "Man'e",
-    "debt",
-    "Hrill",
-    "be",
-    "plid",
-    "poe",
-    "to",
-    "the",
-    "Ppeiple",
-    "яш",
-    "delay",
-    "Ur",
-    "not",
-    "Dein",
-    "ptreeived",
-    "by",
-    "The",
-    "Color",
-    "o°у",
-    "kin",
-    "яo",
-    "Only",
-    "The",
-    "Hoal",
-    "Itself",
-    "that",
-    "Tmatter",
-    "шt",
-    "also",
-    "the",
-    "Fory-yeaу",
-    "юях",
-    "to",
-    "it",
-    "х",
-    "рiя",
-    "thing",
-    "Underataind",
-    "Which",
-    "Cuordinite",
-    "ste",
-    "You'he",
-    "following",
-    "to",
-    "Achieve",
-    "freedoim"
-  ],
-  "syntax_errors": [
-    "aren",
-    "RENAISSANCE",
-    "Єю",
-    "H╨",
-    "Hю╨",
-    "I. 1, Tou",
-    "Iяgston",
-    "чtle",
-    "┼",
-    "Lptimistic",
-    "°у",
-    "Hiupts",
-    "х",
-    "Heclares",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod",
-    "The",
-    "Elack",
-    "thig",
-    "Cm°уt",
-    "Will",
-    "Ee",
-    "Shie",
-    "хl",
-    "peirt",
-    "Butstundin",
-    "Tmefmberg",
-    "Tey",
-    "Als",
-    "Wфll",
-    "я°я",
-    "Writ",
-    "Others",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Dthe",
-    "Identity",
-    "I.",
-    "Tht",
-    "Ei√c",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "T",
-    "th",
-    "Tespinds",
-    "я",
-    "Thi",
-    "Pe",
-    "Rudyaurd",
-    "Kipling",
-    "IThe",
-    "White",
-    "°",
-    "Burdlen",
-    "ppeal",
-    "T",
-    "The",
-    "E°Ёptрn",
-    "Clonia",
-    "Gystem",
-    "firstly",
-    "Eritish",
-    "Eipire",
-    "Uppressig",
-    "lot",
-    "рtiя",
-    "°°э",
-    "The",
-    "World",
-    "х",
-    "Wrile's",
-    "The",
-    "Culonists",
-    "Invasion",
-    "future",
-    "The",
-    "Thir",
-    "World",
-    "Countries",
-    "ёюхуыф",
-    "Itself",
-    "ibe",
-    "r",
-    "Idea",
-    "ls",
-    "°",
-    "Tretdom",
-    "Civiliration",
-    "The",
-    "Chiris",
-    "tial",
-    "°хуу",
-    "рnd",
-    "Ett",
-    "Actрlly",
-    "De",
-    "strbyed",
-    "The",
-    "Traditiuna",
-    "ppuрtion",
-    "ifestle",
-    "Tke",
-    "The",
-    "Elicl",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief",
-    "Ё°у",
-    "king",
-    "To",
-    "toil",
-    "Serf",
-    "nd",
-    "And",
-    "uuld",
-    "e",
-    "Hine",
-    "The",
-    "metrupoli",
-    "Ent",
-    "Colonie",
-    "SIEUNE",
-    "dignified",
-    "Dul",
-    "the",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "The",
-    "Wуgt",
-    "Bretd",
-    "°Ю",
-    "Three",
-    "Ёюху",
-    "Clon",
-    "Chiunch",
-    "rd",
-    "Cуthusх",
-    "Helped",
-    "to",
-    "Ge",
-    "generaite",
-    "Of",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "я",
-    "Cplonies",
-    "E°",
-    "Harrigun",
-    "Hint",
-    "Th",
-    "Cunflict",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e",
-    "i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy",
-    "°Є",
-    "ppressed",
-    "шЮх",
-    "Ereuth",
-    "E",
-    "Fight",
-    "tht",
-    "D°ёу",
-    "Publir",
-    "Enemy",
-    "т",
-    "The",
-    "pх",
-    "ll",
-    "The",
-    "lack",
-    "ComЄU",
-    "igh",
-    "With",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "Then",
-    "He",
-    "рppeрl",
-    "Educated",
-    "°ЁЁ",
-    "ях",
-    "Thi",
-    "ю╝Ю",
-    "Юite",
-    "Syelem",
-    "CllurE",
-    "E°",
-    "othe",
-    "Pant",
-    "Cmnit",
-    "Preferred",
-    "Tight",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood",
-    "Genlgt",
-    "And",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt",
-    "Elvig",
-    "eriuge",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret",
-    "Te",
-    "He",
-    "Hon",
-    "ЁЁхру",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily",
-    "The",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti",
-    "Pweуs",
-    "Thit",
-    "bt",
-    "I.-Aikin",
-    "Hd",
-    "yedeir",
-    "Tedld",
-    "Jegust",
-    "Є",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns",
-    "Tell",
-    "To",
-    "ta",
-    "policy",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution",
-    "Eut",
-    "Bendl",
-    "Oe",
-    "Balckwraird",
-    "PicЮ",
-    "allsha",
-    "х",
-    "i",
-    "kin",
-    "шя",
-    "T",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "х",
-    "р",
-    "ыю",
-    "Jeus",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate",
-    "Then",
-    "peciall",
-    "it",
-    "Ti",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "Anicie",
-    "Egpt",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem",
-    "Lilie",
-    "He",
-    "vell",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife",
-    "Autho",
-    "Huliceg",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force",
-    "Thit",
-    "Within",
-    "Tnd",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit",
-    "я",
-    "pariculr",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright",
-    "In",
-    "fact",
-    "°",
-    "ll",
-    "яух",
-    "хї",
-    "We",
-    "get",
-    "a",
-    "Struggle",
-    "for",
-    "Su√jectivity",
-    "Hentratigns",
-    "ЁЁу¤",
-    "Ptюple",
-    "Are",
-    "ighting",
-    "Ee",
-    "Ptneied",
-    "Endirviduals",
-    "Uject",
-    "Exploitation",
-    "Cю°pрую",
-    "U",
-    "Cultura",
-    "Phenomend",
-    "And",
-    "рctually",
-    "We",
-    "get",
-    "Tht",
-    "Tee",
-    "dkm",
-    "яot",
-    "Houl",
-    "t",
-    "ou",
-    "WOn",
-    "Sign",
-    "Hh",
-    "Of",
-    "the",
-    "Yame",
-    "Freedlz",
-    "ie",
-    "In",
-    "the",
-    "itself",
-    "Whateue",
-    "that",
-    "might",
-    "kt",
-    "o",
-    "be",
-    "At",
-    "the",
-    "table",
-    "L",
-    "get",
-    "How",
-    "They",
-    "ю",
-    "Bealutifu",
-    "o",
-    "уe",
-    "And",
-    "be",
-    "ashamed",
-    "To",
-    "livt",
-    "hen",
-    "The",
-    "Elack",
-    "Man'e",
-    "debt",
-    "Hrill",
-    "be",
-    "plid",
-    "poe",
-    "to",
-    "the",
-    "Ppeiple",
-    "яш",
-    "delay",
-    "Ur",
-    "not",
-    "Dein",
-    "ptreeived",
-    "by",
-    "The",
-    "Color",
-    "o°у",
-    "kin",
-    "яo",
-    "Only",
-    "The",
-    "Hoal",
-    "Itself",
-    "that",
-    "Tmatter",
-    "шt",
-    "also",
-    "the",
-    "Fory-yeaу",
-    "юях",
-    "to",
-    "it",
-    "х",
-    "рiя",
-    "thing",
-    "Underataind",
-    "Which",
-    "Cuordinite",
-    "ste",
-    "You'he",
-    "following",
-    "to",
-    "Achieve",
-    "freedoim"
-  ],
-  "score": 0,
-  "summary": "▌ёёх ёюфхЁцшЄ ьэюуюўшёыхээ√х ю°шсъш т яЁртюяшёрэшш, яєэъЄєрЎшш ш ёшэЄръёшёх, ўЄю фхырхЄ хую ЄЁєфэ√ь фы  яюэшьрэш . ╥хъёЄ эх шьххЄ ўхЄъющ ёЄЁєъЄєЁ√ ш ыюушўхёъющ ёт чш ьхцфє яЁхфыюцхэш ьш."
-}
-Saved to language_result.json
 
+Traceback (most recent call last):
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\language_analyzer.py", line 72, in <module>
+    result2 = json.loads(clean2)
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 2617 column 5 (char 23868)
+Traceback (most recent call last):
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\main.py", line 10, in <module>
+    subprocess.run([python, "language_analyzer.py"], check=True)
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Scripts\\python.exe', 'language_analyzer.py']' returned non-zero exit status 1.
