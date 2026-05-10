@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\essaytutor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\sources.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\sources.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\essaytutor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\essaytutor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
@@ -74,8 +78,25 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Sources.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Sources.aspx.cs",
+              "RelativeDocumentMoniker": "EYWP\\Sources.aspx.cs",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Sources.aspx.cs",
+              "RelativeToolTip": "EYWP\\Sources.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T09:48:26.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "SignUp.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\SignUp.aspx",
               "RelativeDocumentMoniker": "EYWP\\SignUp.aspx",
@@ -83,12 +104,11 @@
               "RelativeToolTip": "EYWP\\SignUp.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-04-15T11:03:33.272Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-15T11:03:33.272Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "EssayTutor.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\EssayTutor.aspx",
               "RelativeDocumentMoniker": "EYWP\\EssayTutor.aspx",
@@ -101,7 +121,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "PDFUploader.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\PDFUploader.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\PDFUploader.aspx.cs",
@@ -113,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "UserProfileConnection.sql ",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserProfileConnection.sql",
               "RelativeDocumentMoniker": "EYWP\\UserProfileConnection.sql",
@@ -124,7 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "PDFUploader.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\PDFUploader.aspx",
               "RelativeDocumentMoniker": "EYWP\\PDFUploader.aspx",
@@ -136,7 +156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Login.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Login.aspx",
               "RelativeDocumentMoniker": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx",
@@ -148,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Main.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Main.aspx",
               "RelativeDocumentMoniker": "EYWP\\Main.aspx",
@@ -160,7 +180,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "EssayTutor.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\EssayTutor.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\EssayTutor.aspx.cs",
@@ -172,7 +192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "UserDbConnection.sql",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserDbConnection.sql",
               "RelativeDocumentMoniker": "EYWP\\UserDbConnection.sql",
@@ -183,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "SignUp.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\SignUp.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\SignUp.aspx.cs",
@@ -195,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Profile.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Profile.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\Profile.aspx.cs",
@@ -207,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Profile.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Profile.aspx",
               "RelativeDocumentMoniker": "EYWP\\Profile.aspx",
@@ -219,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Web.config",
               "RelativeDocumentMoniker": "EYWP\\Web.config",
@@ -232,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Login.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Login.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\Login.aspx.cs",
@@ -244,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Login.aspx.designer.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Login.aspx.designer.cs",
               "RelativeDocumentMoniker": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.designer.cs",
@@ -256,7 +276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Login.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Login.aspx.cs",
               "RelativeDocumentMoniker": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.cs",
