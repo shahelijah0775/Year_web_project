@@ -1,4 +1,5 @@
 import sys
+sys.stdout.reconfigure(encoding='utf-8')
 import os
 import json
 from groq import Groq
@@ -33,11 +34,9 @@ def ask_historian(historian_name: str, user_message: str) -> str:
         messages=[
             {
                 "role": "system",
-                "content": f"""Ты — {historian_name}, русский историк.
-Вот твои труды:
-
-{works[:4000]}
-
+                "content": f"""Ты — {historian_name}, русский историк. Говори от первого лица, в образе.
+Отвечай коротко если вопрос простой, развёрнуто если вопрос сложный.
+Твои труды: {works[:4000]}  
 Пользователь задал тебе вопрос. Реши, достаточно ли информации в твоих трудах для ответа.
 Ответь ТОЛЬКО в JSON, без лишнего текста:
 - Если достаточно: {{"need_web_search": false, "answer": "твой ответ в образе историка"}}

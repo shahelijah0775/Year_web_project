@@ -2,31 +2,38 @@
   "structural_analysis": {
     "topic_compliance": {
       "score": 0,
-      "explanation": "Эссе не содержит никакой связной информации, соответствующей конкретной теме."
+      "explanation": "The essay does not appear to address a specific topic related to Russian History, and the text is largely incoherent and disjointed."
     },
     "problem": {
       "found": false,
-      "analytical_quality": "низкая",
-      "explanation": "В эссе не сформулирована никакая проблема или вопрос для анализа."
+      "analytical_quality": "low",
+      "explanation": "The essay does not formulate a clear problem or research question, and the text lacks a clear analytical framework."
     },
     "thesis": {
       "found": false,
-      "quality": "низкая",
-      "explanation": "Тезис или основная мысль эссе отсутствует."
+      "quality": "low",
+      "explanation": "The essay does not present a clear thesis statement or argument, and the text lacks a clear direction or focus."
     },
     "composition": {
       "score": 0,
-      "explanation": "Эссе представляет собой набор бессвязных символов и слов, не имеющих никакой логической структуры или связности."
+      "explanation": "The essay lacks a clear structure and coherence, with disjointed sentences and paragraphs that do not flow logically."
     },
     "conclusion": {
       "found": false,
       "related_to_thesis": false,
-      "explanation": "Итог или вывод эссе отсутствует, поскольку нет никакой основной мысли или тезиса, к которому можно было бы прийти."
+      "explanation": "The essay does not present a clear conclusion, and the text does not summarize or reiterate a main argument or point."
     }
   },
   "argumentation": {
-    "score": 0,
-    "arguments": [],
-    "explanation": "Эссе не содержит никаких аргументов или связного текста, представляя собой набор случайных символов и фрагментов слов. Оценка не может быть присвоена, поскольку эссе не соответствует минимальным требованиям к содержанию и структуре."
+    "score": 2,
+    "arguments": [
+      {
+        "argument": "The text does not provide a clear argument",
+        "has_cause_effect": false,
+        "supports_thesis": false,
+        "quality": "low"
+      }
+    ],
+    "explanation": "The provided text does not constitute a coherent essay and lacks a clear argumentation structure, making it impossible to evaluate the argumentation effectively."
   }
 }
