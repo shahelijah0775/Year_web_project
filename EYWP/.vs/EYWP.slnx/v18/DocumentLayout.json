@@ -3,11 +3,34 @@
   "WorkspaceRootPath": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\adminpanel.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\adminpanel.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\adminpanel.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\adminpanel.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/userProfile/True/SqlTable/dbo.userProfileTbl.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\adminpanel.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\adminpanel.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/userDB/True/SqlTable/dbo.usersTbl.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\essaytutor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -20,14 +43,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\eywp\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -48,8 +63,8 @@
       "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\userprofileconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
-      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\userprofileconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+      "AbsoluteMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|c:\\users\\elijah\\source\\repos\\year_web_project1\\eywp\\eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "RelativeMoniker": "D:0:0:{5189B293-978F-47DB-8D6D-63A857C07BDC}|EYWP\\EYWP.csproj|solutionrelative:eywp\\userdbconnection.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -59,21 +74,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "dbo.userProfileTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/userProfile/True/SqlTable/dbo.userProfileTbl.sql",
-              "ToolTip": "dbo.userProfileTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-15T09:35:43.063Z",
+              "DocumentIndex": 3,
+              "Title": "AdminPanel.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx.designer.cs",
+              "RelativeDocumentMoniker": "EYWP\\AdminPanel.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx.designer.cs*",
+              "RelativeToolTip": "EYWP\\AdminPanel.aspx.designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:59:33.745Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
+              "Title": "dbo.userProfileTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/userProfile/True/SqlTable/dbo.userProfileTbl.sql",
+              "ToolTip": "dbo.userProfileTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-15T11:58:41.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminPanel.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx.cs",
+              "RelativeDocumentMoniker": "EYWP\\AdminPanel.aspx.cs",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx.cs*",
+              "RelativeToolTip": "EYWP\\AdminPanel.aspx.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwEkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:57:14.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminPanel.aspx",
+              "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx",
+              "RelativeDocumentMoniker": "EYWP\\AdminPanel.aspx",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\AdminPanel.aspx*",
+              "RelativeToolTip": "EYWP\\AdminPanel.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T11:56:46.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.usersTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/userDB/True/SqlTable/dbo.usersTbl.sql",
+              "ToolTip": "dbo.usersTbl [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-15T11:49:49.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Login.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Login.aspx",
               "RelativeDocumentMoniker": "EYWP\\Login.aspx",
@@ -86,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "EssayTutor.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\EssayTutor.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\EssayTutor.aspx.cs",
@@ -99,32 +163,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "UserDbConnection.sql ",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserDbConnection.sql",
               "RelativeDocumentMoniker": "EYWP\\UserDbConnection.sql",
-              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserDbConnection.sql",
-              "RelativeToolTip": "EYWP\\UserDbConnection.sql",
+              "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserDbConnection.sql*",
+              "RelativeToolTip": "EYWP\\UserDbConnection.sql*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
               "WhenOpened": "2026-04-15T05:46:46.531Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Web.config",
               "RelativeDocumentMoniker": "EYWP\\Web.config",
               "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Web.config",
               "RelativeToolTip": "EYWP\\Web.config",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAswGAAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2026-04-13T07:14:51.516Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "Profile.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Profile.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\Profile.aspx.cs",
@@ -137,7 +201,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "Profile.aspx",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Profile.aspx",
               "RelativeDocumentMoniker": "EYWP\\Profile.aspx",
@@ -145,11 +209,12 @@
               "RelativeToolTip": "EYWP\\Profile.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-04-13T07:23:24.736Z"
+              "WhenOpened": "2026-04-13T07:23:24.736Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "Login.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\Login.aspx.cs",
               "RelativeDocumentMoniker": "EYWP\\Login.aspx.cs",
@@ -157,12 +222,13 @@
               "RelativeToolTip": "EYWP\\Login.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:20:23.703Z"
+              "WhenOpened": "2026-04-13T07:20:23.703Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UserProfileConnection.sql ",
+              "DocumentIndex": 9,
+              "Title": "UserProfileConnection.sql",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserProfileConnection.sql",
               "RelativeDocumentMoniker": "EYWP\\UserProfileConnection.sql",
               "ToolTip": "C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\UserProfileConnection.sql",
@@ -173,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Login.aspx.designer.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Login.aspx.designer.cs",
               "RelativeDocumentMoniker": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.designer.cs",
@@ -181,11 +247,12 @@
               "RelativeToolTip": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:17:58.191Z"
+              "WhenOpened": "2026-04-13T07:17:58.191Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Login.aspx.cs",
               "DocumentMoniker": "C:\\Users\\elijah\\source\\repos\\Year_web_project\\EYWP\\EYWP\\Login.aspx.cs",
               "RelativeDocumentMoniker": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.cs",
@@ -193,7 +260,8 @@
               "RelativeToolTip": "..\\..\\Year_web_project\\EYWP\\EYWP\\Login.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:17:54.966Z"
+              "WhenOpened": "2026-04-13T07:17:54.966Z",
+              "EditorCaption": ""
             }
           ]
         }
