@@ -2,38 +2,31 @@
   "structural_analysis": {
     "topic_compliance": {
       "score": 0,
-      "explanation": "The essay does not appear to address a specific topic related to Russian History, and the text is largely incoherent and disjointed."
+      "explanation": "The text does not appear to be related to any specific historical topic and is mostly composed of nonsensical characters and words."
     },
     "problem": {
-      "found": false,
+      "formulated": false,
       "analytical_quality": "low",
-      "explanation": "The essay does not formulate a clear problem or research question, and the text lacks a clear analytical framework."
+      "explanation": "There is no clear problem statement or analysis in the text."
     },
     "thesis": {
       "found": false,
       "quality": "low",
-      "explanation": "The essay does not present a clear thesis statement or argument, and the text lacks a clear direction or focus."
+      "explanation": "There is no clear thesis statement or argument presented in the text."
     },
     "composition": {
       "score": 0,
-      "explanation": "The essay lacks a clear structure and coherence, with disjointed sentences and paragraphs that do not flow logically."
+      "explanation": "The text lacks a coherent structure and is mostly composed of random characters and words."
     },
     "conclusion": {
       "found": false,
       "related_to_thesis": false,
-      "explanation": "The essay does not present a clear conclusion, and the text does not summarize or reiterate a main argument or point."
+      "explanation": "There is no clear conclusion or summary of the text, and it does not appear to be related to any thesis statement."
     }
   },
   "argumentation": {
-    "score": 2,
-    "arguments": [
-      {
-        "argument": "The text does not provide a clear argument",
-        "has_cause_effect": false,
-        "supports_thesis": false,
-        "quality": "low"
-      }
-    ],
-    "explanation": "The provided text does not constitute a coherent essay and lacks a clear argumentation structure, making it impossible to evaluate the argumentation effectively."
+    "score": 0,
+    "arguments": [],
+    "explanation": "The provided text does not contain any coherent or recognizable arguments related to Russian History. The text appears to be a jumbled collection of characters, words, and phrases that do not form a logical or understandable essay."
   }
 }

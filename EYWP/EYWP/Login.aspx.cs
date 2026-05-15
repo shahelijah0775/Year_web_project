@@ -13,6 +13,9 @@ namespace EYWP
         {
             if (Page.User.Identity.IsAuthenticated)
             {
+                System.Web.Security.FormsAuthentication.SetAuthCookie(lblUsername.ToString(), false);
+                Session["username"] = lblUsername;
+                Response.Redirect("Profile.aspx", false);
                 Response.Redirect("Profile.aspx", false);
                 return;
             }

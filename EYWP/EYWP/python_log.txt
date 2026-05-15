@@ -1,1611 +1,274 @@
-[2026/05/11 09:40:24] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
+[2026/05/15 12:31:17] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_1.jpg...
-[2026/05/11 09:40:27] ppocr DEBUG: dt_boxes num : 5, elapsed : 0.8771059513092041
-[2026/05/11 09:40:27] ppocr DEBUG: cls num  : 5, elapsed : 0.12295413017272949
-[2026/05/11 09:40:28] ppocr DEBUG: rec_res num  : 5, elapsed : 0.3263378143310547
+[2026/05/15 12:31:20] ppocr DEBUG: dt_boxes num : 11, elapsed : 0.8331665992736816
+[2026/05/15 12:31:21] ppocr DEBUG: cls num  : 11, elapsed : 0.23718857765197754
+[2026/05/15 12:31:21] ppocr DEBUG: rec_res num  : 11, elapsed : 0.5277554988861084
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_2.jpg...
-[2026/05/11 09:40:28] ppocr DEBUG: dt_boxes num : 492, elapsed : 0.43901968002319336
-[2026/05/11 09:40:29] ppocr DEBUG: cls num  : 492, elapsed : 1.3038811683654785
-[2026/05/11 09:40:35] ppocr DEBUG: rec_res num  : 492, elapsed : 5.4235546588897705
+[2026/05/15 12:31:22] ppocr DEBUG: dt_boxes num : 281, elapsed : 0.3439667224884033
+[2026/05/15 12:31:22] ppocr DEBUG: cls num  : 281, elapsed : 0.87294602394104
+[2026/05/15 12:31:26] ppocr DEBUG: rec_res num  : 281, elapsed : 3.55820369720459
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_3.jpg...
-[2026/05/11 09:40:35] ppocr DEBUG: dt_boxes num : 106, elapsed : 0.17503690719604492
-[2026/05/11 09:40:35] ppocr DEBUG: cls num  : 106, elapsed : 0.3467366695404053
-[2026/05/11 09:40:37] ppocr DEBUG: rec_res num  : 106, elapsed : 1.2319273948669434
+[2026/05/15 12:31:26] ppocr DEBUG: dt_boxes num : 12, elapsed : 0.11818194389343262
+[2026/05/15 12:31:26] ppocr DEBUG: cls num  : 12, elapsed : 0.03622102737426758
+[2026/05/15 12:31:26] ppocr DEBUG: rec_res num  : 12, elapsed : 0.1485583782196045
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_4.jpg...
-[2026/05/11 09:40:38] ppocr DEBUG: dt_boxes num : 105, elapsed : 0.9044811725616455
-[2026/05/11 09:40:38] ppocr DEBUG: cls num  : 105, elapsed : 0.4347963333129883
-[2026/05/11 09:40:40] ppocr DEBUG: rec_res num  : 105, elapsed : 1.4499478340148926
+[2026/05/15 12:31:27] ppocr DEBUG: dt_boxes num : 102, elapsed : 0.19595837593078613
+[2026/05/15 12:31:27] ppocr DEBUG: cls num  : 102, elapsed : 0.31201171875
+[2026/05/15 12:31:28] ppocr DEBUG: rec_res num  : 102, elapsed : 1.3567609786987305
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_5.jpg...
-[2026/05/11 09:40:40] ppocr DEBUG: dt_boxes num : 33, elapsed : 0.13895130157470703
-[2026/05/11 09:40:40] ppocr DEBUG: cls num  : 33, elapsed : 0.11024785041809082
-[2026/05/11 09:40:41] ppocr DEBUG: rec_res num  : 33, elapsed : 0.8026001453399658
+[2026/05/15 12:31:28] ppocr DEBUG: dt_boxes num : 12, elapsed : 0.12161087989807129
+[2026/05/15 12:31:29] ppocr DEBUG: cls num  : 12, elapsed : 0.03621673583984375
+[2026/05/15 12:31:29] ppocr DEBUG: rec_res num  : 12, elapsed : 0.5338828563690186
+Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_6.jpg...
+[2026/05/15 12:31:30] ppocr DEBUG: dt_boxes num : 440, elapsed : 0.4804372787475586
+[2026/05/15 12:31:31] ppocr DEBUG: cls num  : 440, elapsed : 1.4043872356414795
+[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 440, elapsed : 5.693021059036255
+Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_7.jpg...
+[2026/05/15 12:31:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10698962211608887
+[2026/05/15 12:31:37] ppocr DEBUG: cls num  : 0, elapsed : 0
+[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
 Recognition completed. Results saved to recognized_text.txt.
-[2026/05/11 09:40:41] ppocr DEBUG: dt_boxes num : 33, elapsed : 0.11974859237670898
-[2026/05/11 09:40:41] ppocr DEBUG: cls num  : 33, elapsed : 0.08551383018493652
-[2026/05/11 09:40:41] ppocr DEBUG: rec_res num  : 33, elapsed : 0.4796285629272461
+[2026/05/15 12:31:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10318827629089355
+[2026/05/15 12:31:37] ppocr DEBUG: cls num  : 0, elapsed : 0
+[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
 <class 'list'>
-[[[[[455.0, 84.0], [538.0, 84.0], [538.0, 97.0], [455.0, 97.0]], ('Рш', 0.5152559280395508)], [[[78.0, 146.0], [316.0, 146.0], [316.0, 160.0], [78.0, 160.0]], ('Httpsru. Wikipedie.orgLwikixonkoI_.', 0.6292850971221924)], [[[310.0, 144.0], [406.0, 147.0], [406.0, 161.0], [310.0, 159.0]], ('-Hapgeraht ko.', 0.6498565673828125)], [[[464.0, 144.0], [503.0, 147.0], [503.0, 159.0], [464.0, 156.0]], ('щюэх', 0.7298914194107056)], [[[59.0, 162.0], [135.0, 162.0], [135.0, 176.0], [59.0, 176.0]], ('HttElf www.', 0.7603746652603149)], [[[133.0, 162.0], [187.0, 160.0], [187.0, 174.0], [133.0, 176.0]], ('At.deml.', 0.6913776397705078)], [[[188.0, 162.0], [331.0, 162.0], [331.0, 176.0], [188.0, 176.0]], ('EuUhibeoofHltauEt.', 0.6896325945854187)], [[[326.0, 163.0], [343.0, 163.0], [343.0, 175.0], [326.0, 175.0]], ('Iя.', 0.7672900557518005)], [[[341.0, 161.0], [504.0, 162.0], [504.0, 176.0], [341.0, 175.0]], ('Naruuliar ur--b_su-lerasiB', 0.6547927260398865)], [[[523.0, 161.0], [529.0, 161.0], [529.0, 177.0], [523.0, 177.0]], ('у', 0.6370913982391357)], [[[115.0, 179.0], [249.0, 179.0], [249.0, 192.0], [115.0, 192.0]], ('ttE.mihhe.', 0.6995223760604858)], [[[248.0, 180.0], [309.0, 180.0], [309.0, 191.0], [248.0, 191.0]], ('уюу', 0.7625620365142822)], [[[308.0, 179.0], [410.0, 179.0], [410.0, 192.0], [308.0, 192.0]], ('-misnkhider-', 0.6612343192100525)], [[[431.0, 180.0], [466.0, 180.0], [466.0, 191.0], [431.0, 191.0]], ('Zz', 0.7324832677841187)], [[[464.0, 179.0], [504.0, 179.0], [504.0, 193.0], [464.0, 193.0]], ('шig', 0.6043863296508789)], [[[102.0, 195.0], [406.0, 195.0], [406.0, 208.0], [102.0, 208.0]], ('Httpbtwwu. Eavehietury. budkartadbratskala-mogila', 0.7480949759483337)], [[[401.0, 195.0], [501.0, 195.0], [501.0, 208.0], [401.0, 208.0]], ('Zhert-fashizma', 0.7960214614868164)], [[[448.0, 209.0], [504.0, 207.0], [504.0, 224.0], [449.0, 227.0]], ('Inaroulua', 0.7716230750083923)], [[[155.0, 227.0], [503.0, 227.0], [503.0, 241.0], [155.0, 241.0]], ('HttE wuw.mishphagrg pamlat uge-pamlathiky-Ierovle', 0.8101094961166382)], [[[225.0, 244.0], [300.0, 244.0], [300.0, 258.0], [225.0, 258.0]], ('Itt pstwww.', 0.6506887674331665)], [[[349.0, 245.0], [425.0, 245.0], [425.0, 257.0], [349.0, 257.0]], ('mdatchty', 0.6780633330345154)], [[[440.0, 241.0], [503.0, 244.0], [503.0, 258.0], [439.0, 256.0]], ('Z7э¤in', 0.5719799995422363)], [[[104.0, 261.0], [179.0, 261.0], [179.0, 273.0], [104.0, 273.0]], ('Ittpewruw.', 0.7332413196563721)], [[[175.0, 261.0], [237.0, 261.0], [237.0, 272.0], [175.0, 272.0]], ('Jeuishigen.', 0.840488851070404)], [[[233.0, 260.0], [503.0, 260.0], [503.0, 273.0], [233.0, 273.0]], ('ure belarusneuslettere gmel GumelGhettE.', 0.7668517827987671)], [[[444.0, 277.0], [503.0, 277.0], [503.0, 288.0], [444.0, 288.0]], ('Iridex, itm', 0.8183936476707458)]]]
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+[None]
+юяї
+Ўiў
+юр
+яЄї
+ф
+'Є
+РшЮ
+I''T
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
-°у
-Hiupts.
+хшў
+'я
+?
+iэ
+я
+Iuh.
+GUU
+Є
+OGrG
+я
+ntl
+яi'?
+°
+Iiinir
+я
+Tя
+1,16Є
+юуэя
+чЄ
+РяР
+яяРяя
+╦
+Le
+Ib
 х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэы
+Iы
+ы°
+я'iя.
+Ti
+ш
+o'
+ыш°
+ы'я
+I'Tnn
+'Ti
+no
+IA
+яю
+TЄ
+Iin
+'Tf
+яэ
+Lein
+Tэ
+Tя
+яу
+GL
 {
   "topic_compliance": {
     "score": 0,
-    "explanation": "The essay does not appear to address a specific topic related to Russian History, and the text is largely incoherent and disjointed."
+    "explanation": "The text does not appear to be related to any specific historical topic and is mostly composed of nonsensical characters and words."
   },
   "problem": {
-    "found": false,
+    "formulated": false,
     "analytical_quality": "low",
-    "explanation": "The essay does not formulate a clear problem or research question, and the text lacks a clear analytical framework."
+    "explanation": "There is no clear problem statement or analysis in the text."
   },
   "thesis": {
     "found": false,
     "quality": "low",
-    "explanation": "The essay does not present a clear thesis statement or argument, and the text lacks a clear direction or focus."
+    "explanation": "There is no clear thesis statement or argument presented in the text."
   },
   "composition": {
     "score": 0,
-    "explanation": "The essay lacks a clear structure and coherence, with disjointed sentences and paragraphs that do not flow logically."
+    "explanation": "The text lacks a coherent structure and is mostly composed of random characters and words."
   },
   "conclusion": {
     "found": false,
     "related_to_thesis": false,
-    "explanation": "The essay does not present a clear conclusion, and the text does not summarize or reiterate a main argument or point."
+    "explanation": "There is no clear conclusion or summary of the text, and it does not appear to be related to any thesis statement."
   }
 }
 {
-  "score": 2,
-  "arguments": [
-    {
-      "argument": "The text does not provide a clear argument",
-      "has_cause_effect": false,
-      "supports_thesis": false,
-      "quality": "low"
-    }
-  ],
-  "explanation": "The provided text does not constitute a coherent essay and lacks a clear argumentation structure, making it impossible to evaluate the argumentation effectively."
+  "score": 0,
+  "arguments": [],
+  "explanation": "The provided text does not contain any coherent or recognizable arguments related to Russian History. The text appears to be a jumbled collection of characters, words, and phrases that do not form a logical or understandable essay."
 }
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+юяї
+Ўiў
+юр
+яЄї
+ф
+'Є
+РшЮ
+I''T
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
-°у
-Hiupts.
+хшў
+'я
+?
+iэ
+я
+Iuh.
+GUU
+Є
+OGrG
+я
+ntl
+яi'?
+°
+Iiinir
+я
+Tя
+1,16Є
+юуэя
+чЄ
+РяР
+яяРяя
+╦
+Le
+Ib
 х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэы
+Iы
+ы°
+я'iя.
+Ti
+ш
+o'
+ыш°
+ы'я
+I'Tnn
+'Ti
+no
+IA
+яю
+TЄ
+Iin
+'Tf
+яэ
+Lein
+Tэ
+Tя
+яу
+GL
 {
-  "facts": [
-    {
-      "type": "Personality",
-      "value": "Hughes",
-      "correct": false,
-      "explanation": "The text does not provide enough context to identify the historical figure Hughes"
-    },
-    {
-      "type": "Personality",
-      "value": "Rudyaurd Kipling",
-      "correct": true,
-      "explanation": "Rudyard Kipling was a British author and poet"
-    },
-    {
-      "type": "Event",
-      "value": "The Renaissance",
-      "correct": true,
-      "explanation": "The Renaissance was a cultural and intellectual movement in Europe from the 14th to the 17th century"
-    },
-    {
-      "type": "Date",
-      "value": "None",
-      "correct": false,
-      "explanation": "No specific dates are mentioned in the text"
-    },
-    {
-      "type": "Personality",
-      "value": "Kendrich",
-      "correct": false,
-      "explanation": "The text does not provide enough context to identify the historical figure Kendrich"
-    }
-  ],
-  "score": 2,
-  "summary": "The text appears to be a jumbled collection of words and phrases, with some references to historical figures and events, but lacks coherence and clarity. The text does not demonstrate a clear understanding of Russian history or any specific historical topic."
+  "facts": [],
+  "score": 0,
+  "summary": "The provided text does not contain any coherent or relevant information related to Russian History. It appears to be a jumbled collection of characters, words, and phrases that do not form a meaningful essay or provide any historical facts."
 }
 {
-  "terms": [
-    {
-      "term": "RENAISSANCE",
-      "used_correctly": false,
-      "explanation": "The term 'Renaissance' is not clearly related to the rest of the essay, which appears to be about colonialism, freedom, and social issues."
-    },
-    {
-      "term": "Elack Population",
-      "used_correctly": false,
-      "explanation": "The term 'Elack Population' seems to be a typo or mistranslation, and its meaning is unclear in the context of the essay."
-    },
-    {
-      "term": "Civiliration",
-      "used_correctly": false,
-      "explanation": "The term 'Civiliration' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Serf",
-      "used_correctly": true,
-      "explanation": "The term 'Serf' is used correctly in the context of feudalism and social hierarchy."
-    },
-    {
-      "term": "Colonie",
-      "used_correctly": true,
-      "explanation": "The term 'Colonie' is used correctly in the context of colonialism and imperialism."
-    },
-    {
-      "term": "Cplonies",
-      "used_correctly": true,
-      "explanation": "The term 'Cplonies' is used correctly in the context of colonialism and imperialism, although it appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Eurpti",
-      "used_correctly": false,
-      "explanation": "The term 'Eurpti' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Eurie",
-      "used_correctly": false,
-      "explanation": "The term 'Eurie' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Harrigun",
-      "used_correctly": false,
-      "explanation": "The term 'Harrigun' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Cunflict",
-      "used_correctly": true,
-      "explanation": "The term 'Cunflict' is used correctly in the context of social and political struggles, although it appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Ereuth",
-      "used_correctly": false,
-      "explanation": "The term 'Ereuth' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Pn ferrtd",
-      "used_correctly": false,
-      "explanation": "The term 'Pn ferrtd' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "CllurE",
-      "used_correctly": false,
-      "explanation": "The term 'CllurE' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Brotherhood",
-      "used_correctly": true,
-      "explanation": "The term 'Brotherhood' is used correctly in the context of social and political movements."
-    },
-    {
-      "term": "Identily",
-      "used_correctly": true,
-      "explanation": "The term 'Identily' is used correctly in the context of social and cultural identity, although it appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Exploitation",
-      "used_correctly": true,
-      "explanation": "The term 'Exploitation' is used correctly in the context of social and economic issues."
-    },
-    {
-      "term": "Cultura",
-      "used_correctly": true,
-      "explanation": "The term 'Cultura' is used correctly in the context of cultural and social issues, although it appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Phenomend",
-      "used_correctly": false,
-      "explanation": "The term 'Phenomend' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Suicide",
-      "used_correctly": false,
-      "explanation": "The term 'Suicide' is not clearly related to the rest of the essay and appears to be out of context."
-    },
-    {
-      "term": "Freedlz",
-      "used_correctly": false,
-      "explanation": "The term 'Freedlz' is not a valid historical term and appears to be a typo or mistranslation."
-    },
-    {
-      "term": "Elack Man",
-      "used_correctly": false,
-      "explanation": "The term 'Elack Man' seems to be a typo or mistranslation, and its meaning is unclear in the context of the essay."
-    }
-  ],
-  "score": 1,
-  "summary": "The essay appears to be a collection of random words and phrases, with many typos and mistranslations. The historical terms used are often incorrect or out of context, and the essay lacks a clear structure and coherence."
+  "terms": [],
+  "score": 0,
+  "summary": "The provided text does not contain any coherent historical terms or content, appearing to be a jumbled collection of characters and words without meaningful context or relevance to Russian History or any other historical topic."
 }
 Saved to fact_check_result.json
-aren
-RENAISSANCE
-Єю
-H╨
-Hю╨
+юяї
+Ўiў
+юр
+яЄї
+ф
+'Є
+РшЮ
+I''T
 
-I. 1, Tou
-Iяgston
-Hughes.
-This
-чtle
-┼
-Lptimistic.
-°у
-Hiupts.
+хшў
+'я
+?
+iэ
+я
+Iuh.
+GUU
+Є
+OGrG
+я
+ntl
+яi'?
+°
+Iiinir
+я
+Tя
+1,16Є
+юуэя
+чЄ
+РяР
+яяРяя
+╦
+Le
+Ib
 х
-Heclares.
-Afie
-ng
-Sllrven
-ptriod.
-The
-Elack
-Population.
-thig
-Cm°уt
-Will
-Ee the.
-Shie ty.
-хl
-peirt.
-Butstundin
+яэы
+Iы
+ы°
+я'iя.
+Ti
+ш
+o'
+ыш°
+ы'я
+I'Tnn
+'Ti
+no
+IA
+яю
+TЄ
+Iin
+'Tf
+яэ
+Lein
+Tэ
+Tя
+яу
+GL
 {
   "scientific_quality": 0,
   "conversational_absence": 0,
   "coherence": 0,
   "score": 0,
-  "explanation": "The text appears to be a jumbled collection of words and phrases, with no clear structure or coherence. It does not resemble a typical essay and lacks any semblance of scientific or academic writing. The presence of conversational expressions and lack of formal tone further detract from its overall quality."
+  "explanation": "The text does not appear to be a coherent essay, but rather a collection of random characters, words, and phrases in multiple languages, including Russian, English, and others. It lacks any discernible structure, argument, or scientific content, making it impossible to evaluate as a historical essay."
 }
-{
-  "spelling_errors": [
-    "aren",
-    "RENAISSANCE",
-    "H╨",
-    "Hю╨",
-    "Iяgston",
-    "чtle",
-    "┼",
-    "Lptimistic",
-    "°у",
-    "Hiupts",
-    "х",
-    "Heclares",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod",
-    "Elack",
-    "thig",
-    "Cm°уt",
-    "Ee",
-    "Shie",
-    "хl",
-    "peirt",
-    "Butstundin",
-    "Tmefmberg",
-    "Wфll",
-    "я°я",
-    "Writ",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Nin",
-    "Dthe",
-    "Eш√c",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "Tespinds",
-    "я",
-    "Thi",
-    "Pe",
-    "Rudyaurd",
-    "Kipling",
-    "IThe",
-    "White",
-    "°",
-    "Burdlen",
-    "ppeal",
-    "E°Ёptрn",
-    "Clonia",
-    "Gystem",
-    "Eritish",
-    "Eipire",
-    "Uppressig",
-    "рtiя",
-    "°°э",
-    "Wrile's",
-    "Culonists",
-    "future",
-    "Thir",
-    "ёюхуыф",
-    "ibe",
-    "Idea",
-    "ls",
-    "°",
-    "Tretdom",
-    "Civiliration",
-    "Chiris",
-    "tial",
-    "°хуу",
-    "рnd",
-    "Ett",
-    "Actрlly",
-    "De",
-    "strbyed",
-    "Traditiuna",
-    "ppuрtion",
-    "ifestle",
-    "Tke",
-    "Elicl",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief",
-    "Ё°у",
-    "king",
-    "To",
-    "toil",
-    "Serf",
-    "nd",
-    "And",
-    "uuld",
-    "e",
-    "Hine",
-    "metrupoli",
-    "Ent",
-    "Colonie",
-    "SIEUNE",
-    "dignified",
-    "Dul",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "Wуgt",
-    "Bretd",
-    "°Ю",
-    "Ёюху",
-    "Clon",
-    "Chiunch",
-    "rd",
-    "Cуthusх",
-    "Ge",
-    "generaite",
-    "Of",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "я",
-    "Cplonies",
-    "E°",
-    "Harrigun",
-    "Hint",
-    "Th",
-    "Cunflict",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e",
-    "i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy",
-    "°Є",
-    "ppressed",
-    "iя",
-    "°l",
-    "шЮх",
-    "Ereuth",
-    "E",
-    "Fight",
-    "tht",
-    "D°ёу",
-    "Publir",
-    "Enemy",
-    "т",
-    "pх",
-    "ll",
-    "ComЄU",
-    "igh",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "Then",
-    "He",
-    "рppeрl",
-    "Educated",
-    "°ЁЁ",
-    "ях",
-    "Thi",
-    "°",
-    "Pn",
-    "ferrtd",
-    "ю╝Ю",
-    "Юite",
-    "Syelem",
-    "CllurE",
-    "othe",
-    "Pant",
-    "Cmnit",
-    "Preferred",
-    "°",
-    "Tight",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood",
-    "Genlgt",
-    "And",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt",
-    "Elvig",
-    "eriuge",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret",
-    "Te",
-    "i",
-    "He",
-    "r",
-    "Hon",
-    "ЁЁхру",
-    "°",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily",
-    "The",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti",
-    "Pweуs",
-    "Thit",
-    "bt",
-    "I.-Aikin",
-    "Hd",
-    "yedeir",
-    "Tedld",
-    "Jegust",
-    "Є",
-    "The",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns",
-    "Tell",
-    "To",
-    "ta",
-    "policy",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution",
-    "Eut",
-    "Bendl",
-    "Oe",
-    "Balckwraird",
-    "PicЮ",
-    "°",
-    "allsha",
-    "°",
-    "e",
-    "i",
-    "kin",
-    "шя",
-    "T",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "°",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "e",
-    "р",
-    "lю",
-    "Jeus",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate",
-    "Then",
-    "peciall",
-    "it",
-    "Ti",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "the",
-    "Anicie",
-    "Egpt",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem",
-    "Lilie",
-    "He",
-    "vell",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife",
-    "The",
-    "Autho",
-    "Huliceg",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force",
-    "Thit",
-    "Within",
-    "Tnd",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit",
-    "я",
-    "pariculr",
-    "The",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright"
-  ],
-  "punctuation_errors": [
-    "aren",
-    "RENAISSANCE",
-    "Єю",
-    "H╨",
-    "Hю╨",
-    "I. 1,",
-    "Tou",
-    "Iяgston",
-    "Hughes.",
-    "This",
-    "чtle",
-    "┼",
-    "Lptimistic.",
-    "°у",
-    "Hiupts.",
-    "х",
-    "Heclares.",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod.",
-    "The",
-    "Elack",
-    "Population.",
-    "thig",
-    "Cm°уt",
-    "Will",
-    "Ee",
-    "the.",
-    "Shie",
-    "ty.",
-    "хl",
-    "peirt.",
-    "Butstundin!",
-    "Tmefmberg.",
-    "Tey",
-    "Als",
-    "Wфll",
-    "in",
-    "A°ericn",
-    "я°я",
-    "Writ.",
-    "Others.",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Nin.",
-    "Dthe!",
-    "Identity.",
-    "I.",
-    "Tht",
-    "Ei√c!",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "T",
-    "th",
-    "Tespinds",
-    "я",
-    "Thi",
-    "Pe",
-    "Rudyaurd",
-    "Kipling?",
-    "IThe",
-    "White'.",
-    "°",
-    "Burdlen",
-    "ppeal",
-    "T",
-    "The",
-    "E°Ёptрn",
-    "Clonia",
-    "Gystem.",
-    "firstly.",
-    "Eritish",
-    "Eipire.",
-    "Uppressig",
-    "lot.",
-    "рtiя",
-    "°°э",
-    "The",
-    "World",
-    "х",
-    "Wrile's",
-    "The",
-    "Culonists",
-    "Invasion",
-    "future'.",
-    "The",
-    "Thir",
-    "World",
-    "Countries.",
-    "ёюхуыф",
-    "Itself",
-    "ibe",
-    "r.",
-    "Idea",
-    "ls",
-    "°",
-    "Tretdom.",
-    "Civiliration.",
-    "The",
-    "Chiris",
-    "tial",
-    "°хуу",
-    "рnd",
-    "Ett.",
-    "Actрlly",
-    "De",
-    "strbyed",
-    "The",
-    "Traditiuna.",
-    "ppuрtion",
-    "ifestle.",
-    "Tke",
-    "The",
-    "Elicl.",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief.",
-    "Ё°у",
-    "king?",
-    "To",
-    "toil",
-    "Serf",
-    "nd",
-    "And",
-    "uuld",
-    "e",
-    "Hine.",
-    "The",
-    "metrupoli.",
-    "Ent",
-    "Colonie.",
-    "SIEUNE",
-    "dignified.",
-    "Dul",
-    "The",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "The",
-    "Wуgt",
-    "Bretd",
-    "°Ю",
-    "Three",
-    "Ёюху",
-    "Clon.",
-    "Chiunch.",
-    "rd",
-    "Cуthusх",
-    "Helped",
-    "to",
-    "Ge",
-    "generaite.",
-    "Of",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "я",
-    "Cplonies.",
-    "E°",
-    "Harrigun",
-    "Hint!",
-    "Th",
-    "Cunflict.",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e",
-    "i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy.",
-    "°Є",
-    "ppressed",
-    "iя",
-    "°l",
-    "шЮх",
-    "Ereuth.",
-    "E.",
-    "Fight",
-    "tht",
-    "D°ёу",
-    "Publir",
-    "Enemy",
-    "т",
-    "The",
-    "pх",
-    "ll",
-    "The",
-    "lack",
-    "ComЄU",
-    "igh",
-    "With",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "Then.",
-    "He",
-    "рppeрl",
-    "Educated.",
-    "°ЁЁ",
-    "ях",
-    "Thi?",
-    "°",
-    "Pn",
-    "ferrtd",
-    "ю╝Ю",
-    "Юite",
-    "Syelem.",
-    "CllurE.",
-    "othe",
-    "Pant",
-    "of",
-    "Cmnit",
-    "Preferred",
-    "°",
-    "Tight.",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim.",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood.",
-    "Genlgt.",
-    "And",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt?",
-    "Elvig",
-    "eriuge.",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret.",
-    "Te",
-    "i",
-    "He",
-    "r.",
-    "Hon",
-    "ЁЁхру",
-    "°",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily.",
-    "The",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them.",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti!",
-    "Pweуs",
-    "Thit",
-    "bt.",
-    "I.-Aikin.",
-    "Hd",
-    "yedeir",
-    "Tedld!",
-    "Jegust.",
-    "Є",
-    "The",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel.",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns.",
-    "Tell",
-    "To",
-    "the",
-    "policy.",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution.",
-    "Eut",
-    "Bendl.",
-    "Oe",
-    "Balckwraird.",
-    "PicЮ",
-    "°",
-    "allsha",
-    "°",
-    "e",
-    "i",
-    "kin",
-    "шя",
-    "T?",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "°",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "e",
-    "р",
-    "lю",
-    "Jeus.",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate.",
-    "Then",
-    "peciall",
-    "it",
-    "Ti!",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "the",
-    "Anicie",
-    "Egpt?",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem.",
-    "Lilie",
-    "He",
-    "vell.",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It.",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife.",
-    "The",
-    "Autho!",
-    "Huliceg.",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey.",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force.",
-    "Thit",
-    "Within",
-    "Tnd.",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit.",
-    "я",
-    "pariculr",
-    "The",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part.",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend.",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched.",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall.",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting.",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright"
-  ],
-  "syntax_errors": [
-    "aren",
-    "RENAISSANCE",
-    "Єю",
-    "H╨",
-    "Hю╨",
-    "I. 1,",
-    "Tou",
-    "Iяgston",
-    "Hughes.",
-    "This",
-    "чtle",
-    "┼",
-    "Lptimistic.",
-    "°у",
-    "Hiupts.",
-    "х",
-    "Heclares.",
-    "Afie",
-    "ng",
-    "Sllrven",
-    "ptriod.",
-    "The",
-    "Elack",
-    "Population.",
-    "thig",
-    "Cm°уt",
-    "Will",
-    "Ee",
-    "the.",
-    "Shie",
-    "ty.",
-    "хl",
-    "peirt.",
-    "Butstundin!",
-    "Tmefmberg.",
-    "Tey",
-    "Als",
-    "Wфll",
-    "in",
-    "A°ericn",
-    "я°я",
-    "Writ.",
-    "Others.",
-    "Pрtritis",
-    "Eя",
-    "Teatricted",
-    "Nin.",
-    "Dthe!",
-    "Identity.",
-    "I.",
-    "Tht",
-    "Ei√c!",
-    "эя",
-    "Eurieя",
-    "Hugr",
-    "ууiт",
-    "T",
-    "th",
-    "Tespinds",
-    "я",
-    "Thi",
-    "Pe",
-    "Rudyaurd",
-    "Kipling?",
-    "IThe",
-    "White'.",
-    "°",
-    "Burdlen",
-    "ppeal",
-    "T",
-    "The",
-    "E°Ёptрn",
-    "Clonia",
-    "Gystem.",
-    "firstly.",
-    "Eritish",
-    "Eipire.",
-    "Uppressig",
-    "lot.",
-    "рtiя",
-    "°°э",
-    "The",
-    "World",
-    "х",
-    "Wrile's",
-    "The",
-    "Culonists",
-    "Invasion",
-    "future'.",
-    "The",
-    "Thir",
-    "World",
-    "Countries.",
-    "ёюхуыф",
-    "Itself",
-    "ibe",
-    "r.",
-    "Idea",
-    "ls",
-    "°",
-    "Tretdom.",
-    "Civiliration.",
-    "The",
-    "Chiris",
-    "tial",
-    "°хуу",
-    "рnd",
-    "Ett.",
-    "Actрlly",
-    "De",
-    "strbyed",
-    "The",
-    "Traditiuna.",
-    "ppuрtion",
-    "ifestle.",
-    "Tke",
-    "The",
-    "Elicl.",
-    "шЮя",
-    "urie",
-    "Reduce",
-    "TЮeiу",
-    "Chief.",
-    "Ё°у",
-    "king?",
-    "To",
-    "toil",
-    "Serf",
-    "nd",
-    "And",
-    "uuld",
-    "e",
-    "Hine.",
-    "The",
-    "metrupoli.",
-    "Ent",
-    "Colonie.",
-    "SIEUNE",
-    "dignified.",
-    "Dul",
-    "The",
-    "Sent",
-    "Tх",
-    "хnd",
-    "rth",
-    "The",
-    "Wуgt",
-    "Bretd",
-    "°Ю",
-    "Three",
-    "Ёюху",
-    "Clon.",
-    "Chiunch.",
-    "rd",
-    "Cуthusх",
-    "Helped",
-    "to",
-    "Ge",
-    "generaite.",
-    "Of",
-    "siety",
-    "kхёЁ",
-    "Te",
-    "Poweу",
-    "я",
-    "Cplonies.",
-    "E°",
-    "Harrigun",
-    "Hint!",
-    "Th",
-    "Cunflict.",
-    "Deiet",
-    "EurptiЮ",
-    "хpiух",
-    "Wi",
-    "юЁ",
-    "e",
-    "i",
-    "Umfai",
-    "yetхm",
-    "Tхшtюя",
-    "Cfficiengy.",
-    "°Є",
-    "ppressed",
-    "iя",
-    "°l",
-    "шЮх",
-    "Ereuth.",
-    "E.",
-    "Fight",
-    "tht",
-    "D°ёу",
-    "Publir",
-    "Enemy",
-    "т",
-    "The",
-    "pх",
-    "ll",
-    "The",
-    "lack",
-    "ComЄU",
-    "igh",
-    "With",
-    "etem",
-    "Cotinшing",
-    "ЁЁыё",
-    "Then.",
-    "He",
-    "рppeрl",
-    "Educated.",
-    "°ЁЁ",
-    "ях",
-    "Thi?",
-    "°",
-    "Pn",
-    "ferrtd",
-    "ю╝Ю",
-    "Юite",
-    "Syelem.",
-    "CllurE.",
-    "othe",
-    "Pant",
-    "of",
-    "Cmnit",
-    "Preferred",
-    "°",
-    "Tight.",
-    "х",
-    "e",
-    "Tem",
-    "Te",
-    "igg",
-    "Nlythim.",
-    "ўущ",
-    "I",
-    "The",
-    "Brotherhood.",
-    "Genlgt.",
-    "And",
-    "Tх",
-    "°ш╝юrit",
-    "Idmirt?",
-    "Elvig",
-    "eriuge.",
-    "Te",
-    "рх",
-    "pёeёh",
-    "e",
-    "dirsugret.",
-    "Te",
-    "i",
-    "He",
-    "r.",
-    "Hon",
-    "ЁЁхру",
-    "°",
-    "х",
-    "Sump",
-    "Te",
-    "х",
-    "P°",
-    "ThEiу",
-    "Identily.",
-    "The",
-    "Icceptince",
-    "Isn't",
-    "fur",
-    "Them.",
-    "i°",
-    "шЁЁ",
-    "They",
-    "Dot",
-    "ighit",
-    "Ti!",
-    "Pweуs",
-    "Thit",
-    "bt.",
-    "I.-Aikin.",
-    "Hd",
-    "yedeir",
-    "Tedld!",
-    "Jegust.",
-    "Є",
-    "The",
-    "Urick",
-    "Tite",
-    "х",
-    "Юю°",
-    "Iice",
-    "discriminatign",
-    "Israel.",
-    "Whe're",
-    "Ethigpi",
-    "Populatio",
-    "ie",
-    "Girt-pur",
-    "Cnditilns.",
-    "Tell",
-    "To",
-    "the",
-    "policy.",
-    "Which",
-    "Problen",
-    "With",
-    "rth",
-    "Tel",
-    "Ai",
-    "P",
-    "opulution.",
-    "Eut",
-    "Bendl.",
-    "Oe",
-    "Balckwraird.",
-    "PicЮ",
-    "°",
-    "allsha",
-    "°",
-    "e",
-    "i",
-    "kin",
-    "шя",
-    "T?",
-    "Ё°ху",
-    "Tяe",
-    "due",
-    "sn't",
-    "°",
-    "Creile",
-    "Hi",
-    "Ethiopian",
-    "e",
-    "р",
-    "lю",
-    "Jeus.",
-    "чщЄэу",
-    "Ste",
-    "d",
-    "Pnefe",
-    "Ne",
-    "uis",
-    "trate.",
-    "Then",
-    "peciall",
-    "it",
-    "Ti!",
-    "Eaet",
-    "┼°у",
-    "Ёt",
-    "Uу",
-    "the",
-    "Anicie",
-    "Egpt?",
-    "Tf",
-    "Pic",
-    "°ne",
-    "Iу°°",
-    "Thiem.",
-    "Lilie",
-    "He",
-    "vell.",
-    "aututmancipatign",
-    "Allrigt",
-    "Kendrich",
-    "It.",
-    "Philostphic",
-    "iх",
-    "Ёiуя",
-    "Blick",
-    "ife.",
-    "The",
-    "Autho!",
-    "Huliceg.",
-    "урЁ",
-    "Culture",
-    "ideals",
-    "Tutntey.",
-    "Whiу",
-    "W°e",
-    "х",
-    "Jue",
-    "ean",
-    "у°Ё",
-    "Hark",
-    "Force.",
-    "Thit",
-    "Within",
-    "Tnd.",
-    "Ё°Ю",
-    "х",
-    "°х",
-    "Cupitallit.",
-    "я",
-    "pariculr",
-    "The",
-    "black",
-    "etime",
-    "American",
-    "ucie",
-    "part.",
-    "Dul",
-    "This",
-    "Gociety",
-    "developinent",
-    "Lrend.",
-    "make",
-    "х",
-    "°tЮю",
-    "Wуу",
-    "Wmiring",
-    "CulturE",
-    "eiched.",
-    "The",
-    "Юшу",
-    "The",
-    "Pху°",
-    "Wя",
-    "я",
-    "mall.",
-    "Thi",
-    "°эуї",
-    "шх",
-    "Furte",
-    "Ordina",
-    "юЁlх",
-    "Reхp",
-    "througЮ",
-    "Herd-",
-    "uуrkinщ",
-    "Thinking",
-    "°у",
-    "Yinigs",
-    "ting.",
-    "Suicide",
-    "But",
-    "ght",
-    "х",
-    "Need",
-    "feel",
-    "eшу",
-    "°",
-    "be",
-    "lieve",
-    "All",
-    "Alright"
-  ],
-  "score": 0,
-  "summary": "The essay contains numerous spelling, punctuation, and syntax errors, making it difficult to understand. The text appears to be a jumbled collection of words and phrases, with no clear structure or coherence. The language is also inconsistent, with a mix of English and non-English words and phrases."
-}
-Saved to language_result.json
 
+Traceback (most recent call last):
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\language_analyzer.py", line 72, in <module>
+    result2 = json.loads(clean2)
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1595 column 10 (char 16800)
+Traceback (most recent call last):
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\main.py", line 10, in <module>
+    subprocess.run([python, "language_analyzer.py"], check=True)
+  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Scripts\\python.exe', 'language_analyzer.py']' returned non-zero exit status 1.

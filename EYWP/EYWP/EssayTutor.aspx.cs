@@ -1,8 +1,6 @@
-using BCrypt.Net;
+using Newtonsoft.Json.Linq;
 using System;
-using System.Configuration;
 using System.Data.SqlClient;
-using System.Web;
 using System.Web.UI;
 
 namespace EYWP
@@ -17,11 +15,14 @@ namespace EYWP
                 return;
             }
 
-
             string json = Session["AnalysisResult"].ToString();
-            var report = Newtonsoft.Json.Linq.JObject.Parse(json);
+            var report = JObject.Parse(json);
 
-            lblResult.Text = $@"
+            string debugUser = Session["username"]?.ToString() ?? "NULL";
+            string debugSaved = Session["ScoresSaved"]?.ToString() ?? "NULL";
+            lblResult.Text = $"<p style='color:red'>DEBUG: username='{debugUser}' | ScoresSaved='{debugSaved}'</p>";
+
+            lblResult.Text += $@"
 <h3>Структурный анализ</h3>
 <p>Соответствие теме: {report["analysis"]["structural_analysis"]["topic_compliance"]["score"]}/5 — {report["analysis"]["structural_analysis"]["topic_compliance"]["explanation"]}</p>
 <p>Проблема: {report["analysis"]["structural_analysis"]["problem"]["analytical_quality"]} — {report["analysis"]["structural_analysis"]["problem"]["explanation"]}</p>
@@ -41,7 +42,55 @@ namespace EYWP
 <p>Грамматика: {report["language"]["grammar"]["score"]}/5 — {report["language"]["grammar"]["summary"]}</p>
 ";
 
-        }
+            if (Session["ScoresSaved"] != null) return;
 
+            string userName = Page.User.Identity.Name;
+            if (string.IsNullOrEmpty(userName))
+            {
+                lblResult.Text += "<p style='color:red'>DEBUG: userName is null — сессия потеряна</p>";
+                return;
+            }
+
+            int topicScore = report["analysis"]["structural_analysis"]["topic_compliance"]["score"]?.Value<int>() ?? 0;
+            int compositionScore = report["analysis"]["structural_analysis"]["composition"]["score"]?.Value<int>() ?? 0;
+            int argumentationScore = report["analysis"]["argumentation"]["score"]?.Value<int>() ?? 0;
+            int factScore = report["fact_checking"]["fact_checking"]["score"]?.Value<int>() ?? 0;
+            int termScore = report["fact_checking"]["term_checking"]["score"]?.Value<int>() ?? 0;
+            int styleScore = report["language"]["style"]["score"]?.Value<int>() ?? 0;
+            int grammarScore = report["language"]["grammar"]["score"]?.Value<int>() ?? 0;
+
+            int totalScore = topicScore + compositionScore + argumentationScore + factScore + termScore + styleScore + grammarScore;
+            lblResult.Text += $"<p style='color:red'>DEBUG: totalScore={totalScore}</p>";
+
+            try
+            {
+                string connStr = "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=userProfile;Integrated Security=True;Connect Timeout=30";
+                using (var conn = new SqlConnection(connStr))
+                {
+                    conn.Open();
+                    string sql = @"
+                        UPDATE userProfileTbl
+                        SET
+                            lastScore     = @totalScore,
+                            averageScore  = (averageScore * writtenEssays + @totalScore) / (writtenEssays + 1),
+                            writtenEssays = writtenEssays + 1
+                        WHERE uName = @userName";
+
+                    using (var cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@totalScore", totalScore);
+                        cmd.Parameters.AddWithValue("@userName", userName);
+                        int rows = cmd.ExecuteNonQuery();
+                        lblResult.Text += $"<p style='color:red'>DEBUG: rows affected={rows}</p>";
+                    }
+                }
+
+                Session["ScoresSaved"] = true;
+            }
+            catch (Exception ex)
+            {
+                lblResult.Text += $"<p style='color:red'>DB ERROR: {ex.Message}</p>";
+            }
+        }
     }
 }
