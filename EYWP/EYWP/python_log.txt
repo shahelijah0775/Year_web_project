@@ -1,271 +1,334 @@
-[2026/05/15 12:31:17] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
+[2026/05/15 15:52:29] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\elijah/.paddleocr/whl\\det\\ml\\Multilingual_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\elijah/.paddleocr/whl\\rec\\cyrillic\\cyrillic_PP-OCRv3_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\elijah\\source\\repos\\Year_web_project1\\EYWP\\EYWP\\venv_paddle\\Lib\\site-packages\\paddleocr\\ppocr\\utils\\dict\\cyrillic_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=True, cls_model_dir='C:\\Users\\elijah/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, ocr=True, recovery=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='ru', det=True, rec=True, type='ocr', ocr_version='PP-OCRv4', structure_version='PP-StructureV2')
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_1.jpg...
-[2026/05/15 12:31:20] ppocr DEBUG: dt_boxes num : 11, elapsed : 0.8331665992736816
-[2026/05/15 12:31:21] ppocr DEBUG: cls num  : 11, elapsed : 0.23718857765197754
-[2026/05/15 12:31:21] ppocr DEBUG: rec_res num  : 11, elapsed : 0.5277554988861084
+[2026/05/15 15:52:32] ppocr DEBUG: dt_boxes num : 9, elapsed : 0.7523543834686279
+[2026/05/15 15:52:32] ppocr DEBUG: cls num  : 9, elapsed : 0.2092888355255127
+[2026/05/15 15:52:33] ppocr DEBUG: rec_res num  : 9, elapsed : 0.4035959243774414
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_2.jpg...
-[2026/05/15 12:31:22] ppocr DEBUG: dt_boxes num : 281, elapsed : 0.3439667224884033
-[2026/05/15 12:31:22] ppocr DEBUG: cls num  : 281, elapsed : 0.87294602394104
-[2026/05/15 12:31:26] ppocr DEBUG: rec_res num  : 281, elapsed : 3.55820369720459
+[2026/05/15 15:52:33] ppocr DEBUG: dt_boxes num : 251, elapsed : 0.259443998336792
+[2026/05/15 15:52:34] ppocr DEBUG: cls num  : 251, elapsed : 0.7000489234924316
+[2026/05/15 15:52:36] ppocr DEBUG: rec_res num  : 251, elapsed : 2.568179130554199
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_3.jpg...
-[2026/05/15 12:31:26] ppocr DEBUG: dt_boxes num : 12, elapsed : 0.11818194389343262
-[2026/05/15 12:31:26] ppocr DEBUG: cls num  : 12, elapsed : 0.03622102737426758
-[2026/05/15 12:31:26] ppocr DEBUG: rec_res num  : 12, elapsed : 0.1485583782196045
+[2026/05/15 15:52:37] ppocr DEBUG: dt_boxes num : 17, elapsed : 0.11662077903747559
+[2026/05/15 15:52:37] ppocr DEBUG: cls num  : 17, elapsed : 0.04281020164489746
+[2026/05/15 15:52:37] ppocr DEBUG: rec_res num  : 17, elapsed : 0.168365478515625
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_4.jpg...
-[2026/05/15 12:31:27] ppocr DEBUG: dt_boxes num : 102, elapsed : 0.19595837593078613
-[2026/05/15 12:31:27] ppocr DEBUG: cls num  : 102, elapsed : 0.31201171875
-[2026/05/15 12:31:28] ppocr DEBUG: rec_res num  : 102, elapsed : 1.3567609786987305
+[2026/05/15 15:52:37] ppocr DEBUG: dt_boxes num : 105, elapsed : 0.17241764068603516
+[2026/05/15 15:52:37] ppocr DEBUG: cls num  : 105, elapsed : 0.24638748168945312
+[2026/05/15 15:52:38] ppocr DEBUG: rec_res num  : 105, elapsed : 1.0504639148712158
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_5.jpg...
-[2026/05/15 12:31:28] ppocr DEBUG: dt_boxes num : 12, elapsed : 0.12161087989807129
-[2026/05/15 12:31:29] ppocr DEBUG: cls num  : 12, elapsed : 0.03621673583984375
-[2026/05/15 12:31:29] ppocr DEBUG: rec_res num  : 12, elapsed : 0.5338828563690186
+[2026/05/15 15:52:38] ppocr DEBUG: dt_boxes num : 33, elapsed : 0.1245875358581543
+[2026/05/15 15:52:39] ppocr DEBUG: cls num  : 33, elapsed : 0.09421324729919434
+[2026/05/15 15:52:39] ppocr DEBUG: rec_res num  : 33, elapsed : 0.7644600868225098
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_6.jpg...
-[2026/05/15 12:31:30] ppocr DEBUG: dt_boxes num : 440, elapsed : 0.4804372787475586
-[2026/05/15 12:31:31] ppocr DEBUG: cls num  : 440, elapsed : 1.4043872356414795
-[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 440, elapsed : 5.693021059036255
+[2026/05/15 15:52:40] ppocr DEBUG: dt_boxes num : 440, elapsed : 0.35680341720581055
+[2026/05/15 15:52:41] ppocr DEBUG: cls num  : 440, elapsed : 1.1381633281707764
+[2026/05/15 15:52:45] ppocr DEBUG: rec_res num  : 440, elapsed : 4.573932409286499
 Processing C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\App_Data\page_7.jpg...
-[2026/05/15 12:31:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10698962211608887
-[2026/05/15 12:31:37] ppocr DEBUG: cls num  : 0, elapsed : 0
-[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/05/15 15:52:46] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10840463638305664
+[2026/05/15 15:52:46] ppocr DEBUG: cls num  : 0, elapsed : 0
+[2026/05/15 15:52:46] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
 Recognition completed. Results saved to recognized_text.txt.
-[2026/05/15 12:31:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10318827629089355
-[2026/05/15 12:31:37] ppocr DEBUG: cls num  : 0, elapsed : 0
-[2026/05/15 12:31:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/05/15 15:52:46] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.09921407699584961
+[2026/05/15 15:52:46] ppocr DEBUG: cls num  : 0, elapsed : 0
+[2026/05/15 15:52:46] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
 <class 'list'>
 [None]
-юяї
-Ўiў
-юр
-яЄї
-ф
-'Є
-РшЮ
-I''T
+юъ
+яР
+,x,d
+шрэ
 
-хшў
-'я
-?
-iэ
 я
-Iuh.
-GUU
-Є
-OGrG
-я
-ntl
-яi'?
-°
-Iiinir
-я
-Tя
-1,16Є
-юуэя
-чЄ
-РяР
-яяРяя
-╦
-Le
-Ib
-х
-яэы
-Iы
-ы°
-я'iя.
-Ti
+хш
+яя
 ш
-o'
-ыш°
-ы'я
-I'Tnn
-'Ti
-no
-IA
-яю
-TЄ
-Iin
-'Tf
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
+°у
 яэ
-Lein
-Tэ
-Tя
-яу
-GL
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 {
   "topic_compliance": {
     "score": 0,
-    "explanation": "The text does not appear to be related to any specific historical topic and is mostly composed of nonsensical characters and words."
+    "explanation": "The text does not appear to be a coherent essay and does not address a specific topic related to Russian History."
   },
   "problem": {
     "formulated": false,
     "analytical_quality": "low",
-    "explanation": "There is no clear problem statement or analysis in the text."
+    "explanation": "The text lacks a clear problem statement and does not demonstrate any analytical thinking."
   },
   "thesis": {
     "found": false,
     "quality": "low",
-    "explanation": "There is no clear thesis statement or argument presented in the text."
+    "explanation": "There is no discernible thesis statement in the text."
   },
   "composition": {
     "score": 0,
-    "explanation": "The text lacks a coherent structure and is mostly composed of random characters and words."
+    "explanation": "The text is disjointed and lacks a clear structure, making it difficult to follow or understand."
   },
   "conclusion": {
     "found": false,
     "related_to_thesis": false,
-    "explanation": "There is no clear conclusion or summary of the text, and it does not appear to be related to any thesis statement."
+    "explanation": "There is no conclusion that ties together the ideas presented in the text, likely due to the lack of a clear thesis or coherent argument."
   }
 }
 {
   "score": 0,
   "arguments": [],
-  "explanation": "The provided text does not contain any coherent or recognizable arguments related to Russian History. The text appears to be a jumbled collection of characters, words, and phrases that do not form a logical or understandable essay."
+  "explanation": "The provided text does not contain a coherent essay with arguments, but rather appears to be a jumbled collection of characters, words, and phrases in multiple languages, including Russian and English. It lacks a clear thesis statement, logical structure, and supporting evidence, making it impossible to evaluate the argumentation."
 }
-юяї
-Ўiў
-юр
-яЄї
-ф
-'Є
-РшЮ
-I''T
+юъ
+яР
+,x,d
+шрэ
 
-хшў
-'я
-?
-iэ
 я
-Iuh.
-GUU
-Є
-OGrG
-я
-ntl
-яi'?
-°
-Iiinir
-я
-Tя
-1,16Є
-юуэя
-чЄ
-РяР
-яяРяя
-╦
-Le
-Ib
-х
-яэы
-Iы
-ы°
-я'iя.
-Ti
+хш
+яя
 ш
-o'
-ыш°
-ы'я
-I'Tnn
-'Ti
-no
-IA
-яю
-TЄ
-Iin
-'Tf
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
+°у
 яэ
-Lein
-Tэ
-Tя
-яу
-GL
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 {
-  "facts": [],
-  "score": 0,
-  "summary": "The provided text does not contain any coherent or relevant information related to Russian History. It appears to be a jumbled collection of characters, words, and phrases that do not form a meaningful essay or provide any historical facts."
+  "facts": [
+    {
+      "type": "date",
+      "value": "фхърсў",
+      "correct": false,
+      "explanation": "Incomplete or unclear date"
+    },
+    {
+      "type": "event",
+      "value": "╪юр",
+      "correct": true,
+      "explanation": "Refers to the Holocaust, a significant event in Russian and world history"
+    },
+    {
+      "type": "personality",
+      "value": "╠юэшщ хЮхэъютшў",
+      "correct": false,
+      "explanation": "Unknown or unclear personality"
+    },
+    {
+      "type": "location",
+      "value": "┴хырЁєё№",
+      "correct": true,
+      "explanation": "Refers to the country of Belarus, relevant to Russian history"
+    },
+    {
+      "type": "event",
+      "value": "Їр°шчьр",
+      "correct": true,
+      "explanation": "Refers to fascism, a significant ideology in Russian and world history"
+    }
+  ],
+  "score": 2,
+  "summary": "The essay appears to be incomplete, unclear, or contains unknown personalities and events. However, it does mention some relevant topics such as the Holocaust and fascism, which are significant in Russian and world history."
 }
 {
   "terms": [],
   "score": 0,
-  "summary": "The provided text does not contain any coherent historical terms or content, appearing to be a jumbled collection of characters and words without meaningful context or relevance to Russian History or any other historical topic."
+  "summary": "The provided text does not contain any coherent historical terms or content, appearing to be a jumbled collection of characters and words without meaningful context or relevance to Russian history."
 }
 Saved to fact_check_result.json
-юяї
-Ўiў
-юр
-яЄї
-ф
-'Є
-РшЮ
-I''T
+юъ
+яР
+,x,d
+шрэ
 
-хшў
-'я
-?
-iэ
 я
-Iuh.
-GUU
-Є
-OGrG
-я
-ntl
-яi'?
-°
-Iiinir
-я
-Tя
-1,16Є
-юуэя
-чЄ
-РяР
-яяРяя
-╦
-Le
-Ib
-х
-яэы
-Iы
-ы°
-я'iя.
-Ti
+хш
+яя
 ш
-o'
-ыш°
-ы'я
-I'Tnn
-'Ti
-no
-IA
-яю
-TЄ
-Iin
-'Tf
+Ё
+Єэ
+H
+i.
+э
+шьЄ
+э
+Р
+эя
+шя
+I'n
+є
+°у
 яэ
-Lein
-Tэ
-Tя
-яу
-GL
-{
-  "scientific_quality": 0,
-  "conversational_absence": 0,
-  "coherence": 0,
-  "score": 0,
-  "explanation": "The text does not appear to be a coherent essay, but rather a collection of random characters, words, and phrases in multiple languages, including Russian, English, and others. It lacks any discernible structure, argument, or scientific content, making it impossible to evaluate as a historical essay."
-}
+TUNI
+у¤.т
+я
+Є
+юРю
+ш
+эу
+Ёр
+яэ
+э
+яш
+Єя
+ю
+яяя
+ря
+я
+яя
+Рш
+ў
+я
+яяыР
+°
+яuР
+Ря
+Ё
+╦?
+LNюIL
+шя
+NL
+я
+ш
+яЁЄ
+Є
+яЁ
+ыэЄ
+'ў
+U
+Єя
+Р
+э
+'э
+ЄЄ┼
+я
+э
+єР
+шэ
+ш
 
 Traceback (most recent call last):
-  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\language_analyzer.py", line 72, in <module>
-    result2 = json.loads(clean2)
-              ^^^^^^^^^^^^^^^^^^
-  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py", line 346, in loads
-    return _default_decoder.decode(s)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 337, in decode
-    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\elijah\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py", line 355, in raw_decode
-    raise JSONDecodeError("Expecting value", s, err.value) from None
-json.decoder.JSONDecodeError: Expecting value: line 1595 column 10 (char 16800)
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\language_analyzer.py", line 12, in <module>
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\venv_paddle\Lib\site-packages\groq\resources\chat\completions.py", line 461, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\venv_paddle\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\venv_paddle\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kmqbj0ttfx6ryy1t7gr4c07f` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99922, Requested 10038. Please try again in 2h23m25.439999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
 Traceback (most recent call last):
   File "C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\main.py", line 10, in <module>
     subprocess.run([python, "language_analyzer.py"], check=True)

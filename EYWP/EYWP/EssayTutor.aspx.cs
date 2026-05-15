@@ -1,14 +1,17 @@
 using Newtonsoft.Json.Linq;
 using System;
+using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Web.UI;
-
+using System.IO;
 namespace EYWP
 {
     public partial class EssayTutor : Page
     {
+
         protected void Page_Load(Object sender, EventArgs e)
         {
+
             if (Session["AnalysisResult"] == null)
             {
                 Response.Redirect("PDFUploader.aspx");
@@ -86,10 +89,63 @@ namespace EYWP
                 }
 
                 Session["ScoresSaved"] = true;
+                GenerateSchedule(json, Page.User.Identity.Name);
             }
             catch (Exception ex)
             {
                 lblResult.Text += $"<p style='color:red'>DB ERROR: {ex.Message}</p>";
+            }
+
+        }
+
+            private void GenerateSchedule(string reportJson, string userName)
+        {
+            try
+            {
+                var psi = new System.Diagnostics.ProcessStartInfo
+                {
+                    FileName = @"C:\Users\elijah\source\repos\Year_web_project1\EYWP\EYWP\.venv\Scripts\python.exe",
+                    Arguments = "schedule_gen.py",
+                    WorkingDirectory = Server.MapPath("~/"),
+                    RedirectStandardInput = true,
+                    RedirectStandardOutput = true,
+                    RedirectStandardError = true,
+                    UseShellExecute = false,
+                    CreateNoWindow = true,
+                    StandardOutputEncoding = System.Text.Encoding.UTF8
+                };
+
+                using (var process = System.Diagnostics.Process.Start(psi))
+                {
+                    process.StandardInput.Write(reportJson);
+                    process.StandardInput.Close();
+
+                    string output = process.StandardOutput.ReadToEnd();
+                    process.WaitForExit();
+
+                    output = output.Trim().TrimStart('\uFEFF');
+                    var tasks = Newtonsoft.Json.JsonConvert.DeserializeObject<List<Newtonsoft.Json.Linq.JObject>>(output);
+
+                    string connStr = "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=userProfile;Integrated Security=True;Connect Timeout=30";
+                    using (var conn = new System.Data.SqlClient.SqlConnection(connStr))
+                    {
+                        conn.Open();
+                        foreach (var task in tasks)
+                        {
+                            var cmd = new System.Data.SqlClient.SqlCommand(@"
+                        INSERT INTO Schedule (uName, taskDate, taskTitle, isAuto)
+                        VALUES (@uName, @taskDate, @taskTitle, 1)", conn);
+                            cmd.Parameters.AddWithValue("@uName", userName);
+                            cmd.Parameters.AddWithValue("@taskDate", task["date"].ToString());
+                            cmd.Parameters.AddWithValue("@taskTitle", task["task"].ToString());
+                            cmd.ExecuteNonQuery();
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                File.AppendAllText(Server.MapPath("~/python_log.txt"), "\nSchedule Error: " + ex.Message);
             }
         }
     }

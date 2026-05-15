@@ -2,31 +2,31 @@
   "structural_analysis": {
     "topic_compliance": {
       "score": 0,
-      "explanation": "The text does not appear to be related to any specific historical topic and is mostly composed of nonsensical characters and words."
+      "explanation": "The text does not appear to be a coherent essay and does not address a specific topic related to Russian History."
     },
     "problem": {
       "formulated": false,
       "analytical_quality": "low",
-      "explanation": "There is no clear problem statement or analysis in the text."
+      "explanation": "The text lacks a clear problem statement and does not demonstrate any analytical thinking."
     },
     "thesis": {
       "found": false,
       "quality": "low",
-      "explanation": "There is no clear thesis statement or argument presented in the text."
+      "explanation": "There is no discernible thesis statement in the text."
     },
     "composition": {
       "score": 0,
-      "explanation": "The text lacks a coherent structure and is mostly composed of random characters and words."
+      "explanation": "The text is disjointed and lacks a clear structure, making it difficult to follow or understand."
     },
     "conclusion": {
       "found": false,
       "related_to_thesis": false,
-      "explanation": "There is no clear conclusion or summary of the text, and it does not appear to be related to any thesis statement."
+      "explanation": "There is no conclusion that ties together the ideas presented in the text, likely due to the lack of a clear thesis or coherent argument."
     }
   },
   "argumentation": {
     "score": 0,
     "arguments": [],
-    "explanation": "The provided text does not contain any coherent or recognizable arguments related to Russian History. The text appears to be a jumbled collection of characters, words, and phrases that do not form a logical or understandable essay."
+    "explanation": "The provided text does not contain a coherent essay with arguments, but rather appears to be a jumbled collection of characters, words, and phrases in multiple languages, including Russian and English. It lacks a clear thesis statement, logical structure, and supporting evidence, making it impossible to evaluate the argumentation."
   }
 }
