@@ -1,39 +1,8 @@
 {
   "fact_checking": {
-    "facts": [
-      {
-        "type": "date",
-        "value": "декабч",
-        "correct": false,
-        "explanation": "Incomplete or unclear date"
-      },
-      {
-        "type": "event",
-        "value": "Шоа",
-        "correct": true,
-        "explanation": "Refers to the Holocaust, a significant event in Russian and world history"
-      },
-      {
-        "type": "personality",
-        "value": "Моний ећенкович",
-        "correct": false,
-        "explanation": "Unknown or unclear personality"
-      },
-      {
-        "type": "location",
-        "value": "Беларусь",
-        "correct": true,
-        "explanation": "Refers to the country of Belarus, relevant to Russian history"
-      },
-      {
-        "type": "event",
-        "value": "фашизма",
-        "correct": true,
-        "explanation": "Refers to fascism, a significant ideology in Russian and world history"
-      }
-    ],
-    "score": 2,
-    "summary": "The essay appears to be incomplete, unclear, or contains unknown personalities and events. However, it does mention some relevant topics such as the Holocaust and fascism, which are significant in Russian and world history."
+    "facts": [],
+    "score": 0,
+    "summary": "The provided text does not contain any coherent or relevant information related to Russian History. It appears to be a jumbled collection of characters, words, and phrases, possibly resulting from a formatting or encoding issue. No historical dates, events, or personalities can be extracted from this text."
   },
   "term_checking": {
     "terms": [],

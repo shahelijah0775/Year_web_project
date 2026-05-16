@@ -3,73 +3,107 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="utf-8" />
     <title>Login</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
     <style>
+        :root { --crimson: #8B1A1A; --bg: #F5F0E8; --text: #2C2416; --light: #E8E0CC; }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
         body {
-            padding: 40px;
-            font-family: Arial, sans-serif;
-            background-color: #f9f9f4;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'EB Garamond', Georgia, serif;
+            font-size: 18px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
+
         .login-container {
-            max-width: 400px;
-            margin: 50px auto;
-            padding: 30px;
             background: white;
-            border-radius: 8px;
-            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--light);
+            padding: 48px 56px;
+            width: 100%;
+            max-width: 420px;
         }
-        .form-group {
-            margin-bottom: 20px;
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--crimson);
+            margin-bottom: 32px;
+            text-align: center;
         }
+
+        .form-group { margin-bottom: 20px; }
+
         label {
             display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--crimson);
             margin-bottom: 6px;
-            font-weight: bold;
+            font-family: 'Playfair Display', serif;
         }
+
         input[type="text"],
         input[type="password"] {
             width: 100%;
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            box-sizing: border-box;
+            padding: 10px 14px;
+            border: 1px solid var(--light);
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'EB Garamond', serif;
+            font-size: 1rem;
         }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            outline: none;
+            border-color: var(--crimson);
+        }
+
         .btn-login {
             width: 100%;
             padding: 12px;
-            background-color: #007bff;
-            color: white;
+            background: var(--crimson);
+            color: #F5F0E8;
             border: none;
-            border-radius: 4px;
-            font-size: 16px;
+            font-family: 'EB Garamond', serif;
+            font-size: 1rem;
             cursor: pointer;
+            letter-spacing: 0.05em;
+            margin-top: 8px;
         }
-        .btn-login:hover {
-            background-color: #0056b3;
-        }
+
+        .btn-login:hover { background: #6B1414; }
     </style>
 </head>
 <body>
     <form id="form1" runat="server">
         <div class="login-container">
-            <h2 class="text-center mb-4">Login</h2>
+            <h2>Login</h2>
 
             <div class="form-group">
-                <asp:Label ID="lblUsername" runat="server" Text="Username:"></asp:Label>
-                <asp:TextBox ID="txtUsername" runat="server" CssClass="form-control"></asp:TextBox>
+                <asp:Label ID="lblUsername" runat="server" Text="Username" />
+                <asp:TextBox ID="txtUsername" runat="server" />
             </div>
 
             <div class="form-group">
-                <asp:Label ID="lblPassword" runat="server" Text="Password:"></asp:Label>
-                <asp:TextBox ID="txtPassword" runat="server" TextMode="Password" CssClass="form-control"></asp:TextBox>
+                <asp:Label ID="lblPassword" runat="server" Text="Password" />
+                <asp:TextBox ID="txtPassword" runat="server" TextMode="Password" />
             </div>
 
             <div class="form-group">
-                <asp:Button ID="btnLogin" runat="server" Text="Login" 
-                            CssClass="btn-login" OnClick="btnLogin_Click" />
+                <asp:Button ID="btnLogin" runat="server" Text="Login"
+                    CssClass="btn-login" OnClick="btnLogin_Click" />
             </div>
-            <asp:Literal ID="litResult" runat="server" EnableViewState="false"></asp:Literal>
+
+            <asp:Literal ID="litResult" runat="server" EnableViewState="false" />
         </div>
     </form>
 </body>

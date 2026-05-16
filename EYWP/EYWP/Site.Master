@@ -1,147 +1,133 @@
-﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="EYWP.SiteMaster" %>
-
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="EYWP.Site" %>
 <!DOCTYPE html>
-
 <html lang="ru">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><%: Page.Title %> - Мое приложение ASP.NET</title>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <title>EYWP</title>
+    <style>
+        :root {
+            --crimson: #8B1A1A;
+            --bg: #F5F0E8;
+            --text: #2C2416;
+            --light: #E8E0CC;
+            --sidebar-width: 220px;
+        }
 
-    <asp:PlaceHolder runat="server">
-        <%: Scripts.Render("~/bundles/modernizr") %>
-    </asp:PlaceHolder>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    <webopt:bundlereference runat="server" path="~/Content/css" />
-    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
-<<<<<<< HEAD
-       <style>
-:root {
-  --crimson: #8B1A1A;
-  --bg: #F5F0E8;
-  --text: #2C2416;
-  --light: #E8E0CC;
-}
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'EB Garamond', Georgia, serif;
+            font-size: 18px;
+            line-height: 1.75;
+            display: flex;
+            min-height: 100vh;
+        }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+        /* Боковая панель */
+        .sidebar {
+            width: var(--sidebar-width);
+            background: white;
+            border-right: 1px solid var(--light);
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            padding: 40px 0;
+        }
 
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'EB Garamond', Georgia, serif;
-  font-size: 18px;
-  line-height: 1.75;
-  padding: 60px 40px;
-}
+        .sidebar-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: var(--crimson);
+            padding: 0 24px 32px;
+            border-bottom: 1px solid var(--light);
+            margin-bottom: 24px;
+        }
 
-.page { max-width: 860px; margin: 0 auto; }
+        .sidebar nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
 
-.page-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.4rem;
-  color: var(--text);
-  margin-bottom: 32px;
-  display: flex;
-  align-items: baseline;
-}
+        .sidebar nav a {
+            font-family: 'EB Garamond', serif;
+            font-size: 1rem;
+            color: var(--text);
+            text-decoration: none;
+            padding: 10px 24px;
+            transition: background 0.2s, color 0.2s;
+        }
 
-.page-title .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 5.5rem;
-  color: var(--crimson);
-  line-height: 0.8;
-  margin-right: 4px;
-  flex-shrink: 0;
-}
+        .sidebar nav a:hover {
+            background: var(--light);
+            color: var(--crimson);
+        }
 
-.section { margin-bottom: 28px; }
+        .sidebar nav a.active {
+            color: var(--crimson);
+            font-weight: 700;
+            border-left: 3px solid var(--crimson);
+        }
 
-.section-heading {
-  display: flex;
-  align-items: baseline;
-  margin-bottom: 10px;
-}
+        .sidebar-bottom {
+            padding: 24px;
+            border-top: 1px solid var(--light);
+        }
 
-.section-heading .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 3.2rem;
-  color: var(--crimson);
-  line-height: 0.85;
-  margin-right: 2px;
-  flex-shrink: 0;
-}
+        .sidebar-bottom a {
+            font-family: 'EB Garamond', serif;
+            font-size: 0.95rem;
+            color: var(--crimson);
+            text-decoration: none;
+        }
 
-.section-heading .heading-text {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.25rem;
-  color: var(--text);
-  font-weight: 700;
-}
+        .sidebar-bottom a:hover { text-decoration: underline; }
 
-.subsection-heading {
-  display: flex;
-  align-items: baseline;
-  margin-bottom: 6px;
-  margin-top: 16px;
-}
+        /* Основной контент */
+        .main-content {
+            margin-left: var(--sidebar-width);
+            flex: 1;
+            padding: 60px 40px;
+            max-width: calc(100% - var(--sidebar-width));
+        }
 
-.subsection-heading .dropcap {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.2rem;
-  color: var(--crimson);
-  line-height: 0.85;
-  margin-right: 2px;
-  flex-shrink: 0;
-}
-
-.subsection-heading .heading-text {
-  font-family: 'EB Garamond', serif;
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-p { text-indent: 1.5em; margin-bottom: 10px; }
-.intro p { text-indent: 0; }
-
-.divider {
-  border: none;
-  border-top: 1px solid var(--light);
-  margin: 36px 0;
-}
-.stable
-{
-  border-collapse: collapse;
-  width: 100%;
-  font-family: sans-serif;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
-}
-           </style>
-=======
-
->>>>>>> 0f8de28307d2614e7a950b1e542d0820407cdf96
+        asp:ContentPlaceHolder { display: block; }
+    </style>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
 </head>
 <body>
-    <form runat="server">
-        <asp:ScriptManager runat="server">
-            <Scripts>
-                <%--To learn more about bundling scripts in ScriptManager see https://go.microsoft.com/fwlink/?LinkID=301884 --%>
-                <%--Framework Scripts--%>
-                <asp:ScriptReference Name="MsAjaxBundle" />
-                <asp:ScriptReference Name="jquery" />
-                <asp:ScriptReference Name="WebForms.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebForms.js" />
-                <asp:ScriptReference Name="WebUIValidation.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebUIValidation.js" />
-                <asp:ScriptReference Name="MenuStandards.js" Assembly="System.Web" Path="~/Scripts/WebForms/MenuStandards.js" />
-                <asp:ScriptReference Name="GridView.js" Assembly="System.Web" Path="~/Scripts/WebForms/GridView.js" />
-                <asp:ScriptReference Name="DetailsView.js" Assembly="System.Web" Path="~/Scripts/WebForms/DetailsView.js" />
-                <asp:ScriptReference Name="TreeView.js" Assembly="System.Web" Path="~/Scripts/WebForms/TreeView.js" />
-                <asp:ScriptReference Name="WebParts.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebParts.js" />
-                <asp:ScriptReference Name="Focus.js" Assembly="System.Web" Path="~/Scripts/WebForms/Focus.js" />
-                <asp:ScriptReference Name="WebFormsBundle" />
-                <%--Site Scripts--%>
-            </Scripts>
-        </asp:ScriptManager>
-     </form>
+    <form id="masterForm" runat="server">
+        <div class="sidebar">
+            <div class="sidebar-logo">EYWP</div>
+            <nav>
+                <a href="Main.aspx">Main page</a>
+                <a href="Profile.aspx">Profile</a>
+                <a href="EssayTutor.aspx">Essay Checking</a>
+                <a href="Dialogue.aspx">Dialogue with historians</a>
+                <a href="Schedule.aspx">Your personal schedule</a>
+                <a href="Biographies.aspx">Historians bios</a>
+                <a href="Sources.aspx">Sources to download</a>
+                <a href="Schools.aspx">Historians schools</a>
+                <a href="SchoolSchedule.aspx">My school schedule</a>
+                <asp:Panel ID="pnlAdmin" runat="server" Visible="false">
+                    <a href="AdminPanel.aspx">Admin Panel</a>
+                </asp:Panel>
+            </nav>
+            <div class="sidebar-bottom">
+                <asp:LinkButton ID="lbLogout" runat="server" OnClick="lbLogout_Click">Log Out</asp:LinkButton>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
 </body>
 </html>

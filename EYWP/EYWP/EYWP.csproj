@@ -128,6 +128,7 @@
     <Content Include="Dialogue.aspx" />
     <Content Include="EssayTutor.aspx" />
     <Content Include="AdminPanel.aspx" />
+    <Content Include="Schedule.aspx" />
     <Content Include="PDFUploader.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="Main.aspx" />
@@ -222,6 +223,13 @@
     </Compile>
     <Compile Include="AdminPanel.aspx.designer.cs">
       <DependentUpon>AdminPanel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Schedule.aspx.cs">
+      <DependentUpon>Schedule.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Schedule.aspx.designer.cs">
+      <DependentUpon>Schedule.aspx</DependentUpon>
     </Compile>
     <Compile Include="PDFUploader.aspx.cs">
       <DependentUpon>PDFUploader.aspx</DependentUpon>

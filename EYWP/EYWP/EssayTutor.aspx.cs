@@ -2,16 +2,16 @@ using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
-using System.Web.UI;
 using System.IO;
+using System.Text;
+using System.Web.UI;
+
 namespace EYWP
 {
     public partial class EssayTutor : Page
     {
-
         protected void Page_Load(Object sender, EventArgs e)
         {
-
             if (Session["AnalysisResult"] == null)
             {
                 Response.Redirect("PDFUploader.aspx");
@@ -21,38 +21,37 @@ namespace EYWP
             string json = Session["AnalysisResult"].ToString();
             var report = JObject.Parse(json);
 
-            string debugUser = Session["username"]?.ToString() ?? "NULL";
-            string debugSaved = Session["ScoresSaved"]?.ToString() ?? "NULL";
-            lblResult.Text = $"<p style='color:red'>DEBUG: username='{debugUser}' | ScoresSaved='{debugSaved}'</p>";
+            // Рендерим секции
+            var sb = new StringBuilder();
+            sb.Append(Section("sec1", "Структурный анализ",
+                $"Соответствие теме: <span class='score-badge'>{report["analysis"]["structural_analysis"]["topic_compliance"]["score"]}/5</span> — {report["analysis"]["structural_analysis"]["topic_compliance"]["explanation"]}<br/>" +
+                $"Проблема: {report["analysis"]["structural_analysis"]["problem"]["analytical_quality"]} — {report["analysis"]["structural_analysis"]["problem"]["explanation"]}<br/>" +
+                $"Тезис: {report["analysis"]["structural_analysis"]["thesis"]["quality"]} — {report["analysis"]["structural_analysis"]["thesis"]["explanation"]}<br/>" +
+                $"Композиция: <span class='score-badge'>{report["analysis"]["structural_analysis"]["composition"]["score"]}/5</span> — {report["analysis"]["structural_analysis"]["composition"]["explanation"]}<br/>" +
+                $"Заключение: {report["analysis"]["structural_analysis"]["conclusion"]["explanation"]}"));
 
-            lblResult.Text += $@"
-<h3>Структурный анализ</h3>
-<p>Соответствие теме: {report["analysis"]["structural_analysis"]["topic_compliance"]["score"]}/5 — {report["analysis"]["structural_analysis"]["topic_compliance"]["explanation"]}</p>
-<p>Проблема: {report["analysis"]["structural_analysis"]["problem"]["analytical_quality"]} — {report["analysis"]["structural_analysis"]["problem"]["explanation"]}</p>
-<p>Тезис: {report["analysis"]["structural_analysis"]["thesis"]["quality"]} — {report["analysis"]["structural_analysis"]["thesis"]["explanation"]}</p>
-<p>Композиция: {report["analysis"]["structural_analysis"]["composition"]["score"]}/5 — {report["analysis"]["structural_analysis"]["composition"]["explanation"]}</p>
-<p>Заключение: {report["analysis"]["structural_analysis"]["conclusion"]["explanation"]}</p>
+            sb.Append(Section("sec2", "Аргументация",
+                $"Оценка: <span class='score-badge'>{report["analysis"]["argumentation"]["score"]}/20</span> — {report["analysis"]["argumentation"]["explanation"]}"));
 
-<h3>Аргументация</h3>
-<p>Оценка: {report["analysis"]["argumentation"]["score"]}/20 — {report["analysis"]["argumentation"]["explanation"]}</p>
+            sb.Append(Section("sec3", "Факт-чекинг",
+                $"Оценка: <span class='score-badge'>{report["fact_checking"]["fact_checking"]["score"]}/10</span> — {report["fact_checking"]["fact_checking"]["summary"]}"));
 
-<h3>Факт-чекинг</h3>
-<p>Оценка: {report["fact_checking"]["fact_checking"]["score"]}/10 — {report["fact_checking"]["fact_checking"]["summary"]}</p>
-<p>Термины: {report["fact_checking"]["term_checking"]["score"]}/5 — {report["fact_checking"]["term_checking"]["summary"]}</p>
+            sb.Append(Section("sec4", "Термины",
+                $"Оценка: <span class='score-badge'>{report["fact_checking"]["term_checking"]["score"]}/5</span> — {report["fact_checking"]["term_checking"]["summary"]}"));
 
-<h3>Язык</h3>
-<p>Стиль: {report["language"]["style"]["score"]}/5 — {report["language"]["style"]["explanation"]}</p>
-<p>Грамматика: {report["language"]["grammar"]["score"]}/5 — {report["language"]["grammar"]["summary"]}</p>
-";
+            sb.Append(Section("sec5", "Стиль",
+                $"Оценка: <span class='score-badge'>{report["language"]["style"]["score"]}/5</span> — {report["language"]["style"]["explanation"]}"));
 
+            sb.Append(Section("sec6", "Грамматика",
+                $"Оценка: <span class='score-badge'>{report["language"]["grammar"]["score"]}/5</span> — {report["language"]["grammar"]["summary"]}"));
+
+            phResult.Controls.Add(new LiteralControl(sb.ToString()));
+
+            // Сохраняем в БД один раз
             if (Session["ScoresSaved"] != null) return;
 
             string userName = Page.User.Identity.Name;
-            if (string.IsNullOrEmpty(userName))
-            {
-                lblResult.Text += "<p style='color:red'>DEBUG: userName is null — сессия потеряна</p>";
-                return;
-            }
+            if (string.IsNullOrEmpty(userName)) return;
 
             int topicScore = report["analysis"]["structural_analysis"]["topic_compliance"]["score"]?.Value<int>() ?? 0;
             int compositionScore = report["analysis"]["structural_analysis"]["composition"]["score"]?.Value<int>() ?? 0;
@@ -61,9 +60,7 @@ namespace EYWP
             int termScore = report["fact_checking"]["term_checking"]["score"]?.Value<int>() ?? 0;
             int styleScore = report["language"]["style"]["score"]?.Value<int>() ?? 0;
             int grammarScore = report["language"]["grammar"]["score"]?.Value<int>() ?? 0;
-
             int totalScore = topicScore + compositionScore + argumentationScore + factScore + termScore + styleScore + grammarScore;
-            lblResult.Text += $"<p style='color:red'>DEBUG: totalScore={totalScore}</p>";
 
             try
             {
@@ -71,34 +68,36 @@ namespace EYWP
                 using (var conn = new SqlConnection(connStr))
                 {
                     conn.Open();
-                    string sql = @"
+                    var cmd = new SqlCommand(@"
                         UPDATE userProfileTbl
-                        SET
-                            lastScore     = @totalScore,
-                            averageScore  = (averageScore * writtenEssays + @totalScore) / (writtenEssays + 1),
+                        SET lastScore = @totalScore,
+                            averageScore = (averageScore * writtenEssays + @totalScore) / (writtenEssays + 1),
                             writtenEssays = writtenEssays + 1
-                        WHERE uName = @userName";
-
-                    using (var cmd = new SqlCommand(sql, conn))
-                    {
-                        cmd.Parameters.AddWithValue("@totalScore", totalScore);
-                        cmd.Parameters.AddWithValue("@userName", userName);
-                        int rows = cmd.ExecuteNonQuery();
-                        lblResult.Text += $"<p style='color:red'>DEBUG: rows affected={rows}</p>";
-                    }
+                        WHERE uName = @userName", conn);
+                    cmd.Parameters.AddWithValue("@totalScore", totalScore);
+                    cmd.Parameters.AddWithValue("@userName", userName);
+                    cmd.ExecuteNonQuery();
                 }
 
                 Session["ScoresSaved"] = true;
-                GenerateSchedule(json, Page.User.Identity.Name);
+                GenerateSchedule(json, userName);
             }
             catch (Exception ex)
             {
-                lblResult.Text += $"<p style='color:red'>DB ERROR: {ex.Message}</p>";
+                File.AppendAllText(Server.MapPath("~/python_log.txt"), "\nDB Error: " + ex.Message);
             }
-
         }
 
-            private void GenerateSchedule(string reportJson, string userName)
+        private string Section(string id, string title, string content)
+        {
+            return $@"
+<div class='section-block'>
+    <h3>{title}</h3>
+    <p>{content}</p>
+</div>";
+        }
+
+        private void GenerateSchedule(string reportJson, string userName)
         {
             try
             {
@@ -124,17 +123,17 @@ namespace EYWP
                     process.WaitForExit();
 
                     output = output.Trim().TrimStart('\uFEFF');
-                    var tasks = Newtonsoft.Json.JsonConvert.DeserializeObject<List<Newtonsoft.Json.Linq.JObject>>(output);
+                    var tasks = Newtonsoft.Json.JsonConvert.DeserializeObject<List<JObject>>(output);
 
                     string connStr = "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=userProfile;Integrated Security=True;Connect Timeout=30";
-                    using (var conn = new System.Data.SqlClient.SqlConnection(connStr))
+                    using (var conn = new SqlConnection(connStr))
                     {
                         conn.Open();
                         foreach (var task in tasks)
                         {
-                            var cmd = new System.Data.SqlClient.SqlCommand(@"
-                        INSERT INTO Schedule (uName, taskDate, taskTitle, isAuto)
-                        VALUES (@uName, @taskDate, @taskTitle, 1)", conn);
+                            var cmd = new SqlCommand(@"
+                                INSERT INTO Schedule (uName, taskDate, taskTitle, isAuto)
+                                VALUES (@uName, @taskDate, @taskTitle, 1)", conn);
                             cmd.Parameters.AddWithValue("@uName", userName);
                             cmd.Parameters.AddWithValue("@taskDate", task["date"].ToString());
                             cmd.Parameters.AddWithValue("@taskTitle", task["task"].ToString());

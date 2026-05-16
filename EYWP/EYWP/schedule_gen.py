@@ -1,6 +1,8 @@
 import sys
+sys.stdout.reconfigure(encoding='utf-8')
 import json
 import os
+os.environ['PYTHONIOENCODING'] = 'utf-8'    
 from urllib import response
 from groq import Groq
 from datetime import date

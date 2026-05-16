@@ -2,17 +2,17 @@
   "structural_analysis": {
     "topic_compliance": {
       "score": 0,
-      "explanation": "The text does not appear to be a coherent essay and does not address a specific topic related to Russian History."
+      "explanation": "The provided text does not appear to be a coherent essay and does not address a specific topic related to Russian History."
     },
     "problem": {
-      "formulated": false,
+      "found": false,
       "analytical_quality": "low",
-      "explanation": "The text lacks a clear problem statement and does not demonstrate any analytical thinking."
+      "explanation": "The text lacks a clear problem statement and does not demonstrate analytical thinking."
     },
     "thesis": {
       "found": false,
       "quality": "low",
-      "explanation": "There is no discernible thesis statement in the text."
+      "explanation": "There is no discernible thesis statement in the provided text."
     },
     "composition": {
       "score": 0,
@@ -21,12 +21,12 @@
     "conclusion": {
       "found": false,
       "related_to_thesis": false,
-      "explanation": "There is no conclusion that ties together the ideas presented in the text, likely due to the lack of a clear thesis or coherent argument."
+      "explanation": "There is no conclusion that ties together the ideas presented in the essay, largely because the text does not present a coherent argument or set of ideas."
     }
   },
   "argumentation": {
     "score": 0,
     "arguments": [],
-    "explanation": "The provided text does not contain a coherent essay with arguments, but rather appears to be a jumbled collection of characters, words, and phrases in multiple languages, including Russian and English. It lacks a clear thesis statement, logical structure, and supporting evidence, making it impossible to evaluate the argumentation."
+    "explanation": "The provided text does not contain a coherent essay with arguments, but rather appears to be a jumbled collection of characters, words, and phrases in multiple languages, including Russian, English, and others. It lacks a clear thesis statement, logical structure, and supporting evidence, making it impossible to evaluate the argumentation."
   }
 }

@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics;
+using System.Web.UI;
 
 namespace EYWP
 {
@@ -11,9 +12,11 @@ namespace EYWP
             string message = txtMessage.Text.Trim();
 
             if (string.IsNullOrEmpty(message)) return;
-
-            lblHistorianName.Text = ddlHistorian.SelectedItem.Text;  
-            lblResponse.Text = RunPython(historian, message);
+            string answer = RunPython(historian, message);
+            string escaped = answer.Replace("'", "\\'").Replace("\n", "\\n").Replace("\r", "");
+            lblHistorianName.Text = ddlHistorian.SelectedItem.Text;
+            ScriptManager.RegisterStartupScript(this, GetType(), "typewriter",
+                $"typeText(document.querySelector('.response-text label'), '{escaped}', 18);", true);
         }
 
         private string RunPython(string historian, string message)

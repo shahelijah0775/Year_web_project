@@ -1,9 +1,2 @@
 ﻿USE userProfile;
-CREATE TABLE Schedule (
-    Id INT IDENTITY PRIMARY KEY,
-    uName VARCHAR(50) NOT NULL,
-    taskDate DATE NOT NULL,
-    taskTitle VARCHAR(500) NOT NULL,
-    isDone BIT NOT NULL DEFAULT 0,
-    isAuto BIT NOT NULL DEFAULT 0
-);
+DELETE FROM Schedule WHERE isAuto = 1;

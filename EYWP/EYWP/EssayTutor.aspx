@@ -1,58 +1,16 @@
-<%@ Page Title="Login" Language="C#" AutoEventWireup="true" CodeBehind="EssayTutor.aspx.cs" Inherits="EYWP.EssayTutor" %>
+<%@ Page Title="Essay Tutor" Language="C#" AutoEventWireup="true" CodeBehind="EssayTutor.aspx.cs" Inherits="EYWP.EssayTutor" MasterPageFile="~/Site.Master" %>
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Upload PDF</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<asp:Content ContentPlaceHolderID="HeadContent" runat="server">
     <style>
-        body {
-            padding: 40px;
-            font-family: Arial, sans-serif;
-            background-color: #f9f9f4;
-        }
-        .login-container {
-            max-width: 400px;
-            margin: 50px auto;
-            padding: 30px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
-        }
-        .form-group {
-            margin-bottom: 20px;
-        }
-        label {
-            display: block;
-            margin-bottom: 6px;
-            font-weight: bold;
-        }
-        input[type="text"],
-        input[type="password"] {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            box-sizing: border-box;
-        }
-        .btn-login {
-            width: 100%;
-            padding: 12px;
-            background-color: #007bff;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-        .btn-login:hover {
-            background-color: #0056b3;
-        }
+        h1 { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--crimson); margin-bottom: 32px; border-bottom: 1px solid var(--light); padding-bottom: 16px; }
+        .section-block { margin-bottom: 28px; }
+        .section-block h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--crimson); margin-bottom: 10px; }
+        .section-block p { font-family: 'EB Garamond', serif; font-size: 1rem; line-height: 1.8; }
+        .score-badge { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--crimson); }
     </style>
-</head>
-<body>
-    <form id="form1" runat="server">
-        <asp:Label ID="lblResult" runat="server" />
-    </form>
-</body>
-</html>
+</asp:Content>
+
+<asp:Content ContentPlaceHolderID="MainContent" runat="server">
+    <h1>Essay Analysis</h1>
+    <asp:PlaceHolder ID="phResult" runat="server" />
+</asp:Content>  
