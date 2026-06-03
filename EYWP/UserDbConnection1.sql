@@ -1,0 +1,1 @@
+﻿INSERT INTO [dbo].[usersTbl] (uName,fName,lName,email,gender,city,yearBorn,prefix,phone,pw, isAdmin) VALUES ('user12344321', 'Ilya', 'Zhuchenko', 'zhuchenko.ilya.v@gmail.com', 'male', 'Herzliya', 1988, 055, 5555555, 'PASSword321!', 1);

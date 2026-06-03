@@ -102,6 +102,10 @@
                 <asp:Button ID="btnLogin" runat="server" Text="Login"
                     CssClass="btn-login" OnClick="btnLogin_Click" />
             </div>
+            <div>
+                <a href="SignUp.aspx" class="button-style">If you don't have an account, sign up!</a>
+
+            </div>
 
             <asp:Literal ID="litResult" runat="server" EnableViewState="false" />
         </div>

@@ -13,3 +13,4 @@
     [averageScore] DECIMAL(2) NOT NULL,
     [lastScore] DECIMAL(2) NOT NULL
 )
+INSERT INTO [dbo].[userProfileTbl] (uName, fName, lName, email, gender, city, yearBorn, prefix, phone, writtenEssays, averageScore, lastScore) VALUES ('user12344321', 'Ilya', 'Zhuchenko', 'zhuchenko.ilya.v@gmail.com', 'male', 'Herzliya', 1988, 055, 5555555, 0, 0.00, 0.00);
