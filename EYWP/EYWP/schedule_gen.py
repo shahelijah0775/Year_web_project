@@ -7,7 +7,7 @@ from urllib import response
 from groq import Groq
 from datetime import date
 
-client  = Groq (api_key = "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")
+client  = Groq (api_key = "")
 def generate_schedule (reposrt_json: str) -> str:
 
     today = date.today().strftime("%Y-%m-%d")
