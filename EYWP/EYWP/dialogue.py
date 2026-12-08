@@ -4,7 +4,7 @@ import os
 import json
 from groq import Groq
 
-client = Groq(api_key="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")
+client = Groq(api_key="")
 
 def load_works(historian_name: str) -> str:
     base_dir = os.path.join(os.path.dirname(__file__), 'HistoryBooks', historian_name)
