@@ -5,7 +5,7 @@ from groq import Groq
 with open('recognized_text.txt', 'r', encoding='utf-8') as f:
     essay_text = f.read()
 
-client = Groq(api_key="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")
+client = Groq(api_key="")
 
 print(essay_text[:200]) 
 
